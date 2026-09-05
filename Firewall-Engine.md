@@ -26,7 +26,7 @@ Unknown connections are blocked by default:
 2. WFP intercepts the connection
 3. CyberWall checks for existing rules
 4. If no rule exists → prompt or block
-5. Your decision becomes a persistent rule
+5. **Allow always** and **Block** become persistent rules; **Allow once** and dismissed prompts apply temporarily (about 10 minutes)
 
 ---
 
@@ -35,57 +35,53 @@ Unknown connections are blocked by default:
 ### Ask to Connect (Default)
 When an unknown app tries to connect:
 - A popup prompt appears
-- Choose **Allow** or **Deny**
-- Option to remember the decision
+- Choose **Block**, **Allow once**, or **Allow always**
+- **Allow once** and dismissed prompts are temporary (about 10 minutes); **Allow always** and **Block** save a persistent rule
 - Auto-block timeout for unanswered prompts
 
 ### Block All
 Silently blocks all unknown connections:
 - No prompts shown
-- Known apps with rules still work
-- Maximum security mode
+- Known apps with allow rules still work
 
 ### Killswitch
 Total network lockdown:
-- Blocks all network traffic
-- Only manually allowed apps work
+- Blocks all network traffic, including allowed apps
+- No prompts shown
 - Emergency use
 
 ### Disabled
 No filtering:
 - All connections allowed
-- Monitoring still active
+- Monitoring stops while disabled
 - Useful for troubleshooting
 
 ### Mode Switching
 Change modes from:
 - System tray icon → right-click menu
-- Settings window
-- Main window toolbar
+- Main window toolbar mode selector
 
 ---
 
 ## Rules
 
 ### Rule Types
+Each rule combines a verdict with a direction:
 | Type | Description |
 |---|---|
-| **Allow** | Permit all network access for the app |
-| **Deny** | Block all network access for the app |
-| **Inbound** | Allow/deny incoming connections |
-| **Outbound** | Allow/deny outgoing connections |
+| **Allow** | Permit network access for the app |
+| **Block** | Deny network access for the app |
+| **Inbound / Outbound / Both** | Separate verdicts can apply to incoming and outgoing connections |
 
 ### Creating Rules
 Rules are created when:
-- You respond to a popup prompt
-- You manually add a rule in Settings
-- You import rules from a backup
+- You respond to a popup prompt with **Allow always** or **Block**
+- You edit per-direction verdicts in the Edit rule dialog
 
 ### Smart Toolchain Rules
 CyberWall automatically resolves companion executables:
-- **Git** → Auto-detects git-remote-https, ssh, etc.
+- **Git** → Auto-detects git-remote-https, git-remote-http, ssh, etc.
 - **Edge WebView2** → Maps host processes correctly
-- **Node.js** → Detects npm, npx, node processes
 
 ### Rule Storage
 Rules are stored in:
@@ -97,31 +93,27 @@ Rules are stored in:
 Each rule stores:
 | Property | Description |
 |---|---|
-| **App path** | Full path to executable |
-| **App name** | Display name |
-| **Verdict** | Allow or Deny |
-| **Direction** | Inbound, Outbound, or Both |
-| **Protocol** | TCP, UDP, or Any |
-| **Remote address** | Specific IP or Any |
-| **Remote port** | Specific port or Any |
+| **App path** | Full path to executable (matching key) |
+| **App name** | Display name resolved from product info |
+| **Verdict** | Allow or Block |
+| **Direction** | Inbound, Outbound, or Both, with separate per-direction verdicts |
+| **Package identity** | Package family name for Store / packaged apps |
 
 ---
 
 ## Process Identity
 
 ### How CyberWall Identifies Apps
+Rules match by executable path and Store package identity. The UI also shows descriptive info:
 | Method | Description |
 |---|---|
-| **File path** | Full executable path |
+| **File path** | Full executable path (rule matching key) |
 | **Package identity** | UWP/MSIX package resolution |
-| **Digital signature** | PE file signature verification |
-| **Product info** | Version, company, product name |
+| **Product info** | Version, company, product name shown in the UI |
+| **Digital signature** | Signer / publisher info shown in the UI |
 
 ### WebView2 Host Resolution
-Maps Edge WebView2 processes back to their host applications:
-- Browser extensions
-- Electron apps
-- WebView2-based desktop apps
+Maps Edge WebView2 runtime processes back to their host applications.
 
 ---
 
@@ -146,21 +138,15 @@ Prevents indefinite prompts:
 ### Main Window
 The main window shows all rules:
 - Search and filter
-- Enable/disable individual rules
-- Delete rules
 - Edit rule properties
+- Delete rules
 
 ### Context Menu
 Right-click a rule for actions:
 | Action | Description |
 |---|---|
 | **Edit** | Modify rule properties |
-| **Disable** | Temporarily disable |
-| **Delete** | Remove the rule |
-| **Open location** | Show executable in Explorer |
-
-### Import/Export
-Backup and restore rules:
-- Export to JSON
-- Import from JSON
-- Share rules between machines
+| **Search online** | Look up the process on the web |
+| **Copy path** | Copy the executable path |
+| **Open folder** | Show executable in Explorer |
+| **Remove** | Delete the rule |
