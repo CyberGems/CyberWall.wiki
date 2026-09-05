@@ -28,14 +28,14 @@ This guide covers installing CyberWall, building from source, and running as a W
 ### Portable ZIP
 1. Download the portable ZIP from releases
 2. Extract to any folder
-3. Run `CyberWall.UI.exe` as Administrator
+3. Run `CyberWall.exe` as Administrator
 
 ### What the Installer Does
 - Installs the application
 - Creates Start Menu shortcuts
 - Creates Desktop shortcut (optional)
-- Adds auto-start entry (optional)
-- Registers the firewall provider
+- Adds auto-start entry via Task Scheduler (optional)
+- Adds Windows Firewall allow rules for CyberWall itself
 
 ---
 
@@ -118,7 +118,7 @@ Run PowerShell as Administrator:
 - Program files
 - Start Menu shortcuts
 - Auto-start entry
-- Firewall provider registration
+- CyberWall's own Windows Firewall allow rules
 
 ### What Is Kept
 - Rules and settings (in `%ProgramData%\CyberWall`)
