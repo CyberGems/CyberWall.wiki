@@ -9,7 +9,7 @@ This guide covers installing CyberWall, building from source, and running as a W
 | Requirement | Minimum |
 |---|---|
 | **OS** | Windows 10 (64-bit) or later |
-| **Architecture** | x64 or ARM64 |
+| **Architecture** | x64 |
 | **Privileges** | Administrator (required for WFP) |
 | **Runtime** | .NET 10 (included in installer) |
 | **Disk space** | ~100 MB |

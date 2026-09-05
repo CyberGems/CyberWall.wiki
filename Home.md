@@ -4,6 +4,8 @@
 
 Here you can learn about the functions and detailed usage of CyberWall.
 
+The main window embeds four tabs: Firewall, Traffic Monitor, Connections Log, and Statistics.
+
 ---
 
 ## Key Features at a Glance
