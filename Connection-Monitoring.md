@@ -9,8 +9,7 @@ CyberWall provides real-time connection monitoring with a detailed log viewer an
 ### What Is Logged
 Every blocked or allowed connection is recorded:
 - Timestamp
-- Application name and path
-- Protocol (TCP/UDP)
+- Application path (name resolved in the UI)
 - Remote IP address and port
 - Direction (inbound/outbound)
 - Action taken (allowed/blocked)
@@ -18,29 +17,25 @@ Every blocked or allowed connection is recorded:
 
 ### Viewing the Log
 Open the log viewer from:
-- Main window → Log button
-- System tray → View Log
-- Settings → Connection Log
+- Main window → Connections tab
+- System tray → blocked log entry
 
 ### Log Features
 | Feature | Description |
 |---|---|
 | **Real-time updates** | New events appear instantly |
-| **Filtering** | Filter by app, IP, port, protocol |
-| **Search** | Full-text search across all fields |
-| **Export** | Export log to CSV |
+| **Filtering** | Text search plus Blocked / Allowed pills |
+| **Search** | Search across app, IP, port, and country |
+| **Copy** | Copy all visible entries to the clipboard |
+| **Open file** | Open the raw log file directly |
 | **Clear** | Clear all log entries |
 
 ### Filtering
 Filter the log by:
 | Filter | Description |
 |---|---|
-| **Application** | Show only specific apps |
-| **IP address** | Filter by remote IP |
-| **Port** | Filter by remote port |
-| **Protocol** | TCP or UDP |
-| **Direction** | Inbound or outbound |
-| **Verdict** | Allowed or blocked |
+| **Text search** | Match app, IP, port, or country |
+| **Verdict** | All, Blocked, or Allowed |
 
 ---
 
@@ -56,8 +51,8 @@ The sidebar shows real-time network speeds:
 | Mode | Description |
 |---|---|
 | **FluidStream** | Animated wave visualization |
-| **Bars** | Bar chart animation |
-| **None** | Numbers only |
+| **Glow Pulse** | Subtle pulse animation |
+| **Static (Disabled)** | Numbers only |
 
 ### Speed Format
 - Auto-scaling units (KB/s, MB/s, GB/s)
@@ -78,7 +73,6 @@ CyberWall monitors internet connectivity:
 Toast alerts for connectivity events:
 - Internet connection lost
 - Internet connection restored
-- Protection status changed
 
 ### Use Case
 - Detect network outages
@@ -90,44 +84,42 @@ Toast alerts for connectivity events:
 ## Application Info Monitor
 
 ### Version Change Detection
-CyberWall detects when applications are updated:
-- Monitors executable version info
-- Alerts when an allowed app changes
-- Prevents unauthorized updates from having access
+CyberWall watches executables that already have rules and notifies when they change:
+- Monitors executable version info, file size, and write time
+- Adds a notification when an allowed app changes
+- Optionally shows a toast alert
+- Existing rules stay in place; review them manually if something looks wrong
 
 ### Monitor Features
 | Feature | Description |
 |---|---|
 | **Version tracking** | Records app version changes |
-| **Path monitoring** | Detects executable relocation |
-| **Signature check** | Verifies digital signatures |
-| **Alerts** | Toast notification on changes |
+| **Binary change detection** | Detects executable size / write-time changes |
+| **Alerts** | Notification-center entry on changes, plus optional toast |
 
 ### Why It Matters
-If an allowed app is replaced by malware:
-- CyberWall detects the change
-- Re-prompts for network access
-- Prevents unauthorized network activity
+If an allowed app is replaced or updated:
+- CyberWall records the change as a notification
+- You can review whether the rule should stay
 
 ---
 
 ## GeoIP Lookup
 
 ### Local GeoIP Database
-CyberWall includes a local IP-to-country database:
-- CC0-licensed whois/ASN data
-- No external API calls
+CyberWall uses a local IP-to-country database:
+- CC0-licensed whois/ASN data, downloaded then cached locally
+- Country-level data only
 - Cached locally for performance
 
 ### What You See
 For each connection:
 - Country flag
 - Country name
-- (Optional) City-level data
 
 ### Privacy
-- All lookups are local
-- No data sent to external services
+- Lookups are local; destination IPs are not sent to a geo API
+- Downloading the database requires internet access
 - Database stored in `%ProgramData%\CyberWall\geo\`
 
 ---
@@ -141,12 +133,12 @@ Connection logs are stored in:
 ```
 
 ### Rotation
-- Automatic log rotation
-- Configurable maximum size
-- Old entries purged automatically
+- Automatic trimming when the file exceeds 4 MB
+- Keeps the most recent entries (last 8000 lines)
+- Not configurable
 
 ### Log Format
-Plain text format:
+Pipe-separated text format:
 - Human-readable timestamps
-- Tab-separated fields
+- Pipe-separated fields
 - Compatible with text editors
