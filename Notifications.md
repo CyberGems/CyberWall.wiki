@@ -17,21 +17,20 @@ Toasts appear as compact notifications:
 ### Toast Types
 | Type | Description |
 |---|---|
-| **Network Activity** | New connection blocked/allowed |
+| **First network activity** | New connection seen for an app |
 | **App Info** | Application version changed |
 | **Internet Event** | Connectivity lost/restored |
-| **Protection Event** | Firewall mode changed |
+| **Protection Event** | Protection turned on/off |
 | **Auto-Block** | Unanswered prompt timed out |
 
 ### Notification Settings
 | Setting | Description |
 |---|---|
-| **Position** | Screen corner for toasts |
-| **Monitor** | Target monitor |
-| **Duration** | How long toasts stay visible |
+| **Position** | Screen position for toasts and prompts |
+| **Monitor** | Target monitor (default follows the cursor) |
 | **App info alerts** | Version change notifications |
 | **Internet alerts** | Connectivity notifications |
-| **Protection alerts** | Mode change notifications |
+| **Protection alerts** | Protection on/off notifications |
 | **Auto-block alerts** | Timeout notifications |
 
 ---
@@ -39,10 +38,7 @@ Toasts appear as compact notifications:
 ## Popup Prompts
 
 ### When Prompts Appear
-In "Ask to Connect" mode, prompts appear when:
-- An unknown app tries to connect
-- A known app tries a new connection type
-- An app's executable has changed
+In "Ask to Connect" mode, a prompt appears when an unknown app without a rule tries to connect.
 
 ### Prompt Content
 Each prompt shows:
@@ -59,11 +55,10 @@ Each prompt shows:
 ### Prompt Actions
 | Action | Description |
 |---|---|
-| **Allow** | Permit the connection |
-| **Deny** | Block the connection |
-| **Remember** | Save decision as a rule |
-| **Allow once** | Permit just this time |
-| **Deny once** | Block just this time |
+| **Allow always** | Permit the app and save a persistent rule |
+| **Allow once** | Permit temporarily (about 10 minutes) |
+| **Block** | Block the app and save a persistent rule |
+| **Dismiss** | Close without saving (temporary block) |
 
 ### Auto-Block Timer
 A countdown timer shows:
@@ -75,19 +70,16 @@ A countdown timer shows:
 
 ## Sound Notifications
 
-### Built-in Sounds
-| Event | Sound |
-|---|---|
-| **Prompt** | Alert sound |
-| **Block** | Block notification |
-| **Allow** | Allow notification |
+### Prompt Sound
+CyberWall plays a short chime when a prompt appears:
+- Single alert sound for new prompts
+- No separate sounds for block / allow events
 
 ### Custom Sounds
-Replace with your own audio files:
-1. Go to Settings → General
-2. Enable **Custom sound**
-3. Select audio file (MP3, WAV)
-4. Preview before applying
+Use your own audio file instead of the built-in chime:
+1. Go to Settings → sound options
+2. Set a custom audio file (WAV, MP3)
+3. Preview before applying
 
 ### Sound Settings
 | Setting | Description |
@@ -100,14 +92,10 @@ Replace with your own audio files:
 ## Notification Position
 
 ### Available Positions
-| Position | Description |
-|---|---|
-| **Top-right** | Default position |
-| **Top-left** | Top-left corner |
-| **Bottom-right** | Above taskbar |
-| **Bottom-left** | Bottom-left corner |
+Eight screen positions are available (corners, centers, and sides).
+The default position is **Bottom-right**.
 
 ### Multi-Monitor
-- Select target monitor for notifications
+- Select a target monitor for notifications
+- Default follows the active monitor under the cursor
 - Independent of main window position
-- Follow-cursor option available
