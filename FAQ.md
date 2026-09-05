@@ -7,7 +7,7 @@ General questions about CyberWall features, configuration, and troubleshooting.
 ## General
 
 ### What is CyberWall?
-CyberWall is a per-application firewall for Windows powered by the Windows Filtering Platform (WFP). It uses a default-deny architecture that intercepts unknown network connections and prompts you to allow or deny them.
+CyberWall is a per-application firewall for Windows powered by the Windows Filtering Platform (WFP). It uses a default-deny architecture that intercepts unknown network connections and prompts you to block them, allow them once, or allow them always.
 
 ### Is CyberWall free?
 Yes. CyberWall is completely free and open source under the GPLv3 license. You can help keep it free [here](https://github.com/CyberGems/CyberWall#%EF%B8%8F-donate).
@@ -34,52 +34,56 @@ No. CyberWall works alongside Windows Defender Firewall. It uses the same WFP la
 **Ask to Connect** is recommended for most apps. It provides security while letting you control which apps can access the network.
 
 ### What is Killswitch?
-Killswitch is total network lockdown. All traffic is blocked except for apps you've explicitly allowed. Useful for emergency situations.
+Killswitch is total network lockdown. All traffic is blocked, including allowed apps. Useful for emergency situations.
 
 ---
 
 ## Rules
 
 ### How do I create rules?
-Rules are created automatically when you respond to prompts. You can also manually add rules in Settings → Rules.
+Rules are created automatically when you answer a prompt with **Allow always** or **Block**. There is no manual rule-creation dialog.
 
 ### What are Smart Toolchain Rules?
-CyberWall automatically resolves companion executables. For example, if you allow Git, it will also allow git-remote-https, ssh, and other Git helper programs.
+CyberWall automatically resolves companion executables. For example, if you allow Git, it will also allow git-remote-https, git-remote-http, ssh, and other Git helper programs.
 
 ### Can I edit rules?
-Yes. Go to Settings → Rules, right-click any rule to edit its properties.
+Yes. In the main window rules list, right-click any rule (or open the Edit rule dialog) to change its inbound/outbound verdicts.
 
 ### How do I backup rules?
-Export rules to JSON: Settings → Rules → Export. You can import them later or on another machine.
+Copy the rules file while CyberWall is closed:
+```
+%ProgramData%\CyberWall\rules.json
+```
+Restore it to the same location to recover your rules.
 
 ---
 
 ## Prompts
 
 ### Why do I keep seeing prompts for the same app?
-Check these settings:
-- **Remember decision** — Make sure to check "Remember" when responding
-- **App version change** — CyberWall re-prompts if the app updates
-- **Different connection type** — Inbound vs outbound may have separate rules
+Check these causes:
+- **Allow once** — temporary decisions expire after about 10 minutes; use **Allow always** for a persistent rule
+- **Dismissed prompt** — closing a prompt without choosing only blocks temporarily
+- **Rule removed** — if the rule was deleted, the next connection prompts again
 
 ### What happens if I don't respond to a prompt?
 After the auto-block timeout (default: 5 minutes), the connection is automatically blocked. You can adjust the timeout in Settings.
 
 ### Can I disable prompts for specific apps?
-Yes. Create a rule for the app with "Allow" verdict and "Remember" enabled. No more prompts for that app.
+Yes. Answer the prompt with **Allow always**. No more prompts for that app.
 
 ---
 
 ## Connection Monitoring
 
 ### What is logged?
-Every blocked or allowed connection is logged with: timestamp, app name, protocol, remote IP/port, direction, and action.
+Every blocked or allowed connection is logged with: timestamp, app path, remote IP/port, direction, action, and process ID.
 
 ### How do I view the connection log?
-Click the Log button in the main window, or right-click the tray icon → View Log.
+Open the Connections tab in the main window, or use the blocked log entry in the tray menu.
 
 ### Can I export logs?
-Yes. The log viewer has an export function to save logs as CSV.
+There is no CSV export. The log viewer can copy entries to the clipboard, open the raw log file, or clear it. The raw file is at `%ProgramData%\CyberWall\blocked.log`.
 
 ---
 
@@ -101,7 +105,6 @@ Yes. The log viewer has an export function to save logs as CSV.
 - Temporarily switch to "Disabled" mode to test
 
 ### High CPU usage
-- Reduce TCP polling frequency in advanced settings
 - Clear old connection logs
 - Restart CyberWall
 
@@ -116,7 +119,7 @@ CyberWall is designed to coexist with Windows Defender Firewall. Third-party fir
 No. WFP filtering operates at kernel level with minimal overhead. Network speed impact is negligible.
 
 ### How much memory does CyberWall use?
-Typically 50-100 MB RAM, depending on the number of rules and log entries.
+CyberWall is designed to be lightweight. Actual usage depends on the number of rules, notifications, and log entries.
 
 ### Does it affect gaming?
 CyberWall has minimal performance impact. You can whitelist your game apps to avoid prompts during gameplay.
