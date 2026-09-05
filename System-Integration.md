@@ -24,11 +24,13 @@ The system tray icon shows:
 Right-click the tray icon for:
 | Action | Description |
 |---|---|
-| **Show/Hide** | Toggle main window |
-| **Firewall mode** | Switch between modes |
-| **View Log** | Open connection log |
+| **Protection switch** | Turn filtering on/off (shows current mode) |
+| **Open CyberWall** | Show the main window |
+| **Notifications** | Open the notification center |
 | **Settings** | Open settings window |
-| **About** | Show about dialog |
+| **Blocked log** | Open the connection log |
+| **Statistics** | Open traffic statistics |
+| **Help** | Wiki, FAQ, changelog, website, donate, about, check for updates |
 | **Exit** | Close CyberWall |
 
 ---
@@ -95,12 +97,12 @@ Close button behavior:
 ### Update Settings
 | Setting | Description |
 |---|---|
-| **Auto-check** | Enable/disable update checking |
-| **Check on startup** | Check when app launches |
+| **Auto-check** | Check for updates on startup (on/off) |
 
 ### Manual Update
-1. Go to Settings → About → **Check for Updates**
-2. Or: Download latest installer from releases
+1. Tray menu → Help → **Check for Updates**
+2. Or: use the About modal update manager
+3. Or: download the latest installer from releases
 
 ---
 
