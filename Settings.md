@@ -11,7 +11,7 @@ CyberWall provides extensive configuration options accessible through the Settin
 |---|---|
 | **Language** | English / Spanish |
 | **Theme** | CyberWall / Dark / Light |
-| **Traffic animation** | FluidStream / Bars / None |
+| **Traffic animation** | FluidStream / Glow Pulse / Static (Disabled) |
 | **Run at startup** | Launch with Windows |
 | **Start minimized** | Start in system tray |
 | **Minimize to tray** | Close button minimizes |
@@ -25,20 +25,21 @@ CyberWall provides extensive configuration options accessible through the Settin
 | Setting | Description |
 |---|---|
 | **Firewall enabled** | Master toggle |
-| **Firewall mode** | Disabled / Block All / Ask / Killswitch |
 | **Auto-block enabled** | Auto-block unanswered prompts |
 | **Auto-block seconds** | Timeout before auto-block (30-1800s) |
+
+> Firewall modes (Ask / Block All / Killswitch) are switched from the main window toolbar, not from Settings.
 
 ---
 
 ### Notifications
 | Setting | Description |
 |---|---|
-| **Position** | Screen corner for toasts |
-| **Monitor** | Target monitor |
+| **Position** | Screen position for toasts (8 positions) |
+| **Monitor** | Target monitor (default follows the cursor) |
 | **App info alerts** | Version change notifications |
 | **Internet alerts** | Connectivity notifications |
-| **Protection alerts** | Mode change notifications |
+| **Protection alerts** | Protection on/off notifications |
 | **Auto-block alerts** | Timeout notifications |
 
 ---
@@ -53,10 +54,8 @@ CyberWall provides extensive configuration options accessible through the Settin
 | **Light** | Light color scheme |
 
 ### Theme Features
-- Live preview in settings
+- Visual theme cards in settings
 - Instant application
-- Custom accent colors
-- Glassmorphic effects
 
 ---
 
@@ -73,32 +72,3 @@ CyberWall provides extensive configuration options accessible through the Settin
 2. Select **Language**
 3. Choose English or Spanish
 4. Changes apply instantly
-
----
-
-## Import/Export
-
-### Export Rules
-Backup your firewall rules:
-1. Go to Settings → Rules
-2. Click **Export**
-3. Choose save location
-4. Rules exported as JSON
-
-### Import Rules
-Restore from backup:
-1. Go to Settings → Rules
-2. Click **Import**
-3. Select the JSON file
-4. Rules are merged with existing
-
----
-
-## Reset Settings
-
-### Reset to Defaults
-1. Go to Settings → General
-2. Click **Reset to Defaults**
-3. Confirm the reset
-
-> ⚠️ This clears all settings and rules. Export first if needed.
