@@ -4,6 +4,7 @@
 
 - [Firewall Engine](Firewall-Engine)
 - [Connection Monitoring](Connection-Monitoring)
+- [Traffic Monitor & Statistics](Traffic-Monitor-Statistics)
 - [Notifications](Notifications)
 - [System Integration](System-Integration)
 - [Settings](Settings)

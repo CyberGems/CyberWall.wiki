@@ -34,6 +34,7 @@ Here you can learn about the functions and detailed usage of CyberWall.
 ### Core Features
 - [Firewall Engine](Firewall-Engine) — WFP filtering, modes, rules
 - [Connection Monitoring](Connection-Monitoring) — Log viewer, network speed
+- [Traffic Monitor & Statistics](Traffic-Monitor-Statistics) — Live bandwidth, top consumers, dashboard
 - [Notifications](Notifications) — Toast alerts, popup prompts
 - [System Integration](System-Integration) — Tray, service, startup
 
