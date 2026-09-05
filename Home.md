@@ -25,7 +25,7 @@ Here you can learn about the functions and detailed usage of CyberWall.
 1. Download the [installer](https://github.com/CyberGems/CyberWall/releases/latest) or portable ZIP
 2. Run with **Administrator privileges** (required for WFP)
 3. CyberWall prompts you when apps try to access the network
-4. Allow or deny each connection
+4. Decide for each application: Block, Allow once, or Allow always
 
 ---
 
