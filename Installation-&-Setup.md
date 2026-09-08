@@ -37,6 +37,17 @@ This guide covers installing CyberWall, building from source, and running as a W
 - Adds auto-start entry via Task Scheduler (optional)
 - Adds Windows Firewall allow rules for CyberWall itself
 
+### Windows SmartScreen
+
+Windows may show a SmartScreen warning the first time you run the CyberWall installer — this is expected until Windows builds enough reputation for the file. The same can appear when launching the portable build.
+
+To continue:
+
+1. Click **More info**.
+2. Click **Run anyway**.
+
+> The installer requires Administrator rights — the SmartScreen bypass steps are the same on the elevated prompt.
+
 ---
 
 ## Building from Source
