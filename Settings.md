@@ -49,7 +49,7 @@ CyberWall provides extensive configuration options accessible through the Settin
 ### Available Themes
 | Theme | Description |
 |---|---|
-| **CyberWall** | Default cyberpunk theme |
+| **CyberWall** | Default theme with neon accents |
 | **Dark** | Standard dark theme |
 | **Light** | Light color scheme |
 
