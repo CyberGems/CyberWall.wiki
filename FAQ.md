@@ -90,7 +90,7 @@ There is no CSV export. The log viewer can copy entries to the clipboard, open t
 ## Troubleshooting
 
 ### Windows shows a SmartScreen warning on install
-Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-&-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
 
 ### CyberWall doesn't start
 - Ensure you're running as Administrator

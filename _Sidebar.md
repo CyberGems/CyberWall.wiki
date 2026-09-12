@@ -8,7 +8,7 @@
 - [Notifications](Notifications)
 - [System Integration](System-Integration)
 - [Settings](Settings)
-- [Installation & Setup](Installation-&-Setup)
+- [Installation & Setup](Installation-and-Setup)
 - [FAQ](FAQ)
 
 ---

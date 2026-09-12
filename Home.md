@@ -42,7 +42,7 @@ Here you can learn about the functions and detailed usage of CyberWall.
 
 ### Configuration
 - [Settings](Settings) — All configurable options
-- [Installation & Setup](Installation-&-Setup) — Install, build, service
+- [Installation & Setup](Installation-and-Setup) — Install, build, service
 
 ### Reference
 - [FAQ](FAQ) — Frequently asked questions
