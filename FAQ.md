@@ -90,7 +90,7 @@ There is no CSV export. The log viewer can copy entries to the clipboard, open t
 ## Troubleshooting
 
 ### Windows shows a SmartScreen warning on install
-Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+Expected for new releases until Windows builds enough reputation for the file; see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
 
 ### CyberWall doesn't start
 - Ensure you're running as Administrator
@@ -112,7 +112,7 @@ Expected for new releases until Windows builds enough reputation for the file �
 - Restart CyberWall
 
 ### Conflicts with other firewalls
-CyberWall is designed to coexist with Windows Defender Firewall. Third-party firewalls may conflict — test with only one enabled.
+CyberWall is designed to coexist with Windows Defender Firewall. Third-party firewalls may conflict; test with only one enabled.
 
 ---
 
