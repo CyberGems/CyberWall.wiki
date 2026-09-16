@@ -1,4 +1,8 @@
-# Welcome to the CyberWall Wiki!
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CyberGems/CyberWall/master/src/CyberWall.UI/Assets/CyberWall.png" width="120" alt="CyberWall logo" />
+</p>
+
+<h1 align="center">Welcome to the CyberWall Wiki!</h1>
 
 **CyberWall** is a modern, high-performance, per-application firewall for Windows, powered by the Windows Filtering Platform (WFP). It uses a default-deny (whitelist) architecture that intercepts unknown network connections and displays interactive real-time prompts per application.
 
