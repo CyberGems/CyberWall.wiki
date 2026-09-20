@@ -10,6 +10,8 @@ The main window embeds four tabs: Firewall, Traffic Monitor, Connections Log, an
 
 Here you can learn about the functions and detailed usage of CyberWall.
 
+> New here? Start with [How do you use CyberWall?](How-Do-You-Use) for simple everyday examples.
+
 ---
 
 ## Key Features at a Glance
@@ -36,6 +38,9 @@ Here you can learn about the functions and detailed usage of CyberWall.
 ---
 
 ## Document Index
+
+### Start Here
+- [How Do You Use CyberWall?](How-Do-You-Use) — Simple everyday examples for new users
 
 ### Core Features
 - [Firewall Engine](Firewall-Engine) — WFP filtering, modes, rules
