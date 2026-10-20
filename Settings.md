@@ -1,6 +1,6 @@
 # Settings
 
-CyberWall provides extensive configuration options accessible through the Settings window.
+CyberWall provides extensive configuration options accessible from the Settings tab of the main window.
 
 ---
 

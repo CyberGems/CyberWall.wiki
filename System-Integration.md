@@ -15,10 +15,11 @@ The system tray icon shows:
 ### Icon States
 | State | Appearance |
 |---|---|
-| **Active** | Normal icon (filtering enabled) |
-| **Disabled** | Grayed out |
-| **Killswitch** | Red indicator |
-| **Activity** | Animated on network events |
+| **Active** | Cyan shield, filtering enabled |
+| **Disabled** | Grey shield, filtering is off |
+| **Enforced by the service** | Cyan shield, the tooltip names the Windows service |
+
+The tooltip states whether the filtering is active, and closing the window to the tray shows a one-time notice explaining that the traffic keeps being filtered in the background.
 
 ### Context Menu
 Right-click the tray icon for:
@@ -41,7 +42,7 @@ Right-click the tray icon for:
 CyberWall can run as a Windows Service:
 - Runs as SYSTEM account
 - No user interface
-- Always active filtering
+- Applies the mode and the state saved in the settings
 - Survives user logoff
 
 ### Service Installation
@@ -59,10 +60,12 @@ Install the service via PowerShell (admin):
 | **Boot protection** | Active from system startup |
 
 ### Service + UI
-Run both service and UI:
-- Service handles filtering
-- UI handles prompts and management
-- Communication via named pipes
+Only one host owns the firewall engine at a time:
+- While the desktop window is open, it owns the engine and shows the prompts
+- The service steps aside and resumes the filtering when the window is closed
+- Both read the same rules file, so the decisions taken in the window are applied by the service
+
+The window shows a notice when the service is the one enforcing the protection, and the switch is disabled until the service is stopped.
 
 ---
 
@@ -92,7 +95,8 @@ Close button behavior:
 1. CyberWall checks GitHub Releases on startup
 2. When an update is available, a toast appears
 3. Download with progress indicator
-4. Installer launches when complete
+4. The downloaded installer is verified against the published SHA256
+5. The installer launches only when the checksum matches; otherwise it is discarded
 
 ### Update Settings
 | Setting | Description |
@@ -138,3 +142,5 @@ All data is in standard formats:
 - JSON for rules and settings
 - Plain text for logs
 - Easy to backup and transfer
+
+The recovery watchdog keeps two extra files in the same folder: `recovery.ps1`, the script the scheduled task runs, and `engine-heartbeat.txt`, the proof that an engine is alive. Both are regenerated automatically and can be deleted safely.

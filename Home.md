@@ -4,9 +4,9 @@
 
 <h1 align="center">Welcome to the CyberWall Wiki!</h1>
 
-**CyberWall** is a modern, high-performance, per-application firewall for Windows, powered by the Windows Filtering Platform (WFP). It uses a default-deny (whitelist) architecture that intercepts unknown network connections and displays interactive real-time prompts per application.
+**CyberWall** is a modern, high-performance, per-application firewall for Windows, built on the Windows Filtering Platform (WFP) and the Windows Firewall that ship with the operating system. It uses a default-deny (whitelist) architecture that intercepts unknown network connections and displays interactive real-time prompts per application.
 
-The main window embeds four tabs: Firewall, Traffic Monitor, Connections Log, and Statistics.
+The main window embeds five tabs: Firewall, Traffic Monitor, Connections Log, Statistics, and Settings.
 
 Here you can learn about the functions and detailed usage of CyberWall.
 
@@ -18,7 +18,7 @@ Here you can learn about the functions and detailed usage of CyberWall.
 
 | Feature | Description |
 |---|---|
-| **Real-Time Filtering** | WFP kernel-level network interception |
+| **Real-Time Filtering** | Kernel-level drop detection through WFP audit events |
 | **Default-Deny Architecture** | Block-by-default with whitelist rules |
 | **Multiple Modes** | Ask, Block All, Killswitch, Disabled |
 | **Connection Monitoring** | Real-time event log and network speed |
@@ -31,7 +31,7 @@ Here you can learn about the functions and detailed usage of CyberWall.
 ## Getting Started
 
 1. Download the [installer](https://github.com/CyberGems/CyberWall/releases/latest) or portable ZIP
-2. Run with **Administrator privileges** (required for WFP)
+2. Run with **Administrator privileges** (required to apply the firewall rules)
 3. CyberWall prompts you when apps try to access the network
 4. Decide for each application: Block, Allow once, or Allow always
 
@@ -43,7 +43,7 @@ Here you can learn about the functions and detailed usage of CyberWall.
 - [How Do You Use CyberWall?](How-Do-You-Use) — Simple everyday examples for new users
 
 ### Core Features
-- [Firewall Engine](Firewall-Engine) — WFP filtering, modes, rules
+- [Firewall Engine](Firewall-Engine) — Filtering, modes, rules
 - [Connection Monitoring](Connection-Monitoring) — Log viewer, network speed
 - [Traffic Monitor & Statistics](Traffic-Monitor-Statistics) — Live bandwidth, top consumers, dashboard
 - [Notifications](Notifications) — Toast alerts, popup prompts

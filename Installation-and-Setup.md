@@ -64,7 +64,10 @@ To continue:
 # Build the solution
 dotnet build
 
-# Run with Administrator privileges (real WFP filtering)
+# Run the tests
+dotnet test
+
+# Run with Administrator privileges (real filtering)
 .\dev-admin.ps1
 
 # Run standard dev session (simulated if non-elevated)
@@ -94,7 +97,7 @@ Run PowerShell as Administrator:
 
 ### Service Benefits
 - Runs as SYSTEM account
-- Always active filtering
+- Applies the mode and the state saved in the settings
 - No user interface required
 - Survives user logoff
 
@@ -129,7 +132,9 @@ Run PowerShell as Administrator:
 - Program files
 - Start Menu shortcuts
 - Auto-start entry
-- CyberWall's own Windows Firewall allow rules
+- The recovery watchdog task
+- Every Windows Firewall rule that CyberWall owns
+- The default-deny profile policy is restored to the Windows default
 
 ### What Is Kept
 - Rules and settings (in `%ProgramData%\CyberWall`)

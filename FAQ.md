@@ -7,16 +7,16 @@ General questions about CyberWall features, configuration, and troubleshooting.
 ## General
 
 ### What is CyberWall?
-CyberWall is a per-application firewall for Windows powered by the Windows Filtering Platform (WFP). It uses a default-deny architecture that intercepts unknown network connections and prompts you to block them, allow them once, or allow them always.
+CyberWall is a per-application firewall for Windows built on the Windows Filtering Platform (WFP) and the Windows Firewall. It uses a default-deny architecture that intercepts unknown network connections and prompts you to block them, allow them once, or allow them always.
 
 ### Is CyberWall free?
 Yes. CyberWall is completely free and open source under the GPLv3 license. You can help keep it free [here](https://github.com/CyberGems/CyberWall#%EF%B8%8F-donate).
 
 ### Why does CyberWall need Administrator privileges?
-WFP operates at the kernel level and requires elevated privileges to install firewall filters and monitor network traffic.
+Applying the firewall rules and reading the kernel drop events both require elevated privileges.
 
 ### Does CyberWall replace Windows Defender Firewall?
-No. CyberWall works alongside Windows Defender Firewall. It uses the same WFP layer but provides per-application prompts and a more user-friendly interface.
+No. CyberWall works alongside Windows Defender Firewall. It uses the same filtering engine but provides per-application prompts and a more user-friendly interface.
 
 ---
 
@@ -35,6 +35,12 @@ No. CyberWall works alongside Windows Defender Firewall. It uses the same WFP la
 
 ### What is Killswitch?
 Killswitch is total network lockdown. All traffic is blocked, including allowed apps. Useful for emergency situations.
+
+### Why do some apps lose the internet when I close CyberWall?
+Closing the window with the X button does not stop CyberWall: it minimizes it to the tray and the filtering keeps running, so the programs you have not allowed stay blocked. Use **Exit** in the tray menu to close it completely, and the original Windows policy is restored for every program.
+
+### What happens if CyberWall crashes?
+A scheduled task named **CyberWall Recovery** checks every two minutes whether the engine is still alive. If it is not, the task restores the original firewall policy and removes the leftover rules, so the machine does not stay without connectivity. The task is disarmed again when CyberWall closes cleanly.
 
 ---
 
@@ -103,6 +109,8 @@ Expected for new releases until Windows builds enough reputation for the file; s
 - Ensure the app doesn't already have a rule
 
 ### Legitimate apps can't connect
+Check whether the app has an **Allow always** rule: the programs you approved keep working, and the rest stay blocked by design. Apps that reconnect constantly (messaging apps, editors) are the first to notice, because they need a new connection for every request.
+- Check whether the app is in the allowed list
 - Check if "Block All" or "Killswitch" mode is active
 - Look for the app in the rules list and verify it's allowed
 - Temporarily switch to "Disabled" mode to test
@@ -119,7 +127,7 @@ CyberWall is designed to coexist with Windows Defender Firewall. Third-party fir
 ## Performance
 
 ### Does CyberWall slow down my internet?
-No. WFP filtering operates at kernel level with minimal overhead. Network speed impact is negligible.
+No. The filtering happens in the kernel with minimal overhead. Network speed impact is negligible.
 
 ### How much memory does CyberWall use?
 CyberWall is designed to be lightweight. Actual usage depends on the number of rules, notifications, and log entries.

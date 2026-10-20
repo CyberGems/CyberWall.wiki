@@ -1,6 +1,6 @@
 # Firewall Engine
 
-CyberWall uses the Windows Filtering Platform (WFP) for kernel-level network filtering with a default-deny architecture.
+CyberWall applies a default-deny architecture using the filtering engine that is already part of Windows. It does not install any driver of its own.
 
 ---
 
@@ -11,8 +11,10 @@ CyberWall operates at two levels:
 
 | Layer | Technology | Description |
 |---|---|---|
-| **Kernel** | WFP (Windows Filtering Platform) | Intercepts network packets at the network layer |
-| **User** | Windows Firewall COM API | Manages persistent firewall rules |
+| **Kernel** | WFP (Windows Filtering Platform) | Reports the connections the Windows Firewall blocks |
+| **User** | Windows Firewall COM API | Applies the persistent per-application rules |
+
+No custom WFP filter is ever installed: the decisions are applied as rules in the Windows Advanced Firewall, with `netsh` and PowerShell as fallbacks.
 
 ### Detection Methods
 | Method | Description |
@@ -20,11 +22,13 @@ CyberWall operates at two levels:
 | **Event ID 5157** | Real-time WFP drop detection via Security Audit log |
 | **TCP Polling** | 400ms connection polling for comprehensive coverage |
 
+The audit subcategory that makes the drop events arrive is enabled only while the protection is on, and it is restored when CyberWall stops, so the Security log does not keep growing afterwards.
+
 ### Default-Deny Philosophy
 Unknown connections are blocked by default:
 1. App attempts network connection
-2. WFP intercepts the connection
-3. CyberWall checks for existing rules
+2. The Windows Firewall blocks the connection
+3. CyberWall detects the block and checks for existing rules
 4. If no rule exists → prompt or block
 5. **Allow always** and **Block** become persistent rules; **Allow once** and dismissed prompts apply temporarily (about 10 minutes)
 
@@ -61,6 +65,29 @@ Change modes from:
 - System tray icon → right-click menu
 - Main window toolbar mode selector
 
+The chosen mode is stored by name, so it is still there after a restart even when it was picked while the protection was off.
+
+---
+
+## Firewall Policy and Recovery
+
+### The Profile Policy
+While the protection is on, the profile policy of every Windows profile is set to **block inbound and block outbound**, and each program is allowed individually. Turning the protection off restores the original policy, which is always an **allowed outbound** state, and removes the rules CyberWall owns. A program that was blocked is therefore not left blocked after the master switch is turned off.
+
+### Watchdog Task
+The default-deny policy is a persistent Windows setting, so a crash could leave the host without connectivity. While the protection is on, a scheduled task named **CyberWall Recovery** checks a heartbeat file every two minutes:
+
+| Situation | Result |
+|---|---|
+| CyberWall is running | The task does nothing |
+| CyberWall stopped unexpectedly | The policy is restored and the leftover rules are removed |
+| The policy could not be restored | The task stays armed and tries again, and the user is warned on the next start |
+
+The task is disarmed when CyberWall closes cleanly.
+
+### Turning the Protection Off
+Use **Exit** from the tray menu to close CyberWall completely. Closing the window with the X button only minimizes it to the tray, and the filtering keeps running in the background. The tray icon shows the state: a grey shield means the protection is off.
+
 ---
 
 ## Rules
@@ -88,6 +115,11 @@ Rules are stored in:
 ```
 %ProgramData%\CyberWall\rules.json
 ```
+
+The file is written atomically, so an interrupted write can never truncate the stored rules.
+
+### Rule Names in Windows Firewall
+Every rule CyberWall creates carries a stable hash of the executable path, for example `CyberWall-Allow-chrome~a1b2c3d4`. Without that hash, two programs with the same file name (two browsers, two installers) would replace each other's rule. Rules created by older versions are recognized and cleaned up on the first run.
 
 ### Rule Properties
 Each rule stores:

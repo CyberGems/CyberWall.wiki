@@ -1,6 +1,6 @@
 # Traffic Monitor & Statistics
 
-The main window embeds four tabs: Firewall, Traffic Monitor, Connections Log, and Statistics. This page covers Traffic Monitor and Statistics. Rules are described in [Firewall Engine](Firewall-Engine) and the event log in [Connection Monitoring](Connection-Monitoring).
+The main window embeds five tabs: Firewall, Traffic Monitor, Connections Log, Statistics, and Settings. This page covers Traffic Monitor and Statistics. Rules are described in [Firewall Engine](Firewall-Engine) and the event log in [Connection Monitoring](Connection-Monitoring).
 
 ---
 
