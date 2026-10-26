@@ -16,4 +16,4 @@
 
 ---
 
-[Changelog](https://github.com/CyberGems/CyberWall/releases) · [Donate](https://github.com/CyberGems/CyberWall#%EF%B8%8F-donate) · [GitHub](https://github.com/CyberGems/CyberWall)
+[Changelog](https://github.com/CyberGems/CyberWall/blob/master/CHANGELOG.md) · [Donate](https://github.com/CyberGems/CyberWall#%EF%B8%8F-donate) · [GitHub](https://github.com/CyberGems/CyberWall)

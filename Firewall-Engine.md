@@ -72,7 +72,21 @@ The chosen mode is stored by name, so it is still there after a restart even whe
 ## Firewall Policy and Recovery
 
 ### The Profile Policy
-While the protection is on, the profile policy of every Windows profile is set to **block inbound and block outbound**, and each program is allowed individually. Turning the protection off restores the original policy, which is always an **allowed outbound** state, and removes the rules CyberWall owns. A program that was blocked is therefore not left blocked after the master switch is turned off.
+While the protection is on, the profile policy of every Windows profile is set to **block inbound and block outbound**, and each program is allowed individually. Turning the protection off restores the original policy, which is always an **allowed outbound** state, and removes the per-application rules, so a program that was blocked is not left blocked after the master switch is turned off.
+
+The core service rules are the exception: `CyberWall-Allow-Core-*` keeps DNS (53), DHCP (67 and 68), NTP (123) and loopback (`127.0.0.0/8` and `::1`) working, and those rules stay when the protection is turned off. Windows needs an explicit allow rule for loopback traffic, so removing them broke applications that talk to `127.0.0.1` while the filtering was being torn down.
+
+### Verified Restore Order
+The restore is applied in a fixed order and then verified:
+
+| Step | What happens |
+|---|---|
+| 1 | `netsh advfirewall reset` runs first, because it is the only step that resets every profile at once |
+| 2 | The inbound action captured when the protection was enabled is applied on top of the reset |
+| 3 | The effective policy is read back through the firewall API, never by parsing the localized `netsh` output |
+| 4 | If a profile still blocks outbound traffic, the reset and the captured actions are applied once more |
+
+Outbound is always restored to **allow**. If the restore cannot be confirmed, the application rules are kept so the host does not lose connectivity, and the failure is reported on the next start instead of passing unnoticed.
 
 ### Watchdog Task
 The default-deny policy is a persistent Windows setting, so a crash could leave the host without connectivity. While the protection is on, a scheduled task named **CyberWall Recovery** checks a heartbeat file every two minutes:

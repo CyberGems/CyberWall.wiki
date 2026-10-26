@@ -55,7 +55,7 @@ Here you can learn about the functions and detailed usage of CyberWall.
 
 ### Reference
 - [FAQ](FAQ) — Frequently asked questions
-- [Changelog](https://github.com/CyberGems/CyberWall/releases) — Release history
+- [Changelog](https://github.com/CyberGems/CyberWall/blob/master/CHANGELOG.md) — Release history
 
 
 ---
