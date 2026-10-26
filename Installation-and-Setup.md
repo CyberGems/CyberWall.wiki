@@ -48,6 +48,18 @@ To continue:
 
 > The installer requires Administrator rights; the SmartScreen bypass steps are the same on the elevated prompt.
 
+### Antivirus False Positives
+
+Some engines flag the installer from time to time, most often Microsoft (`Trojan:Win32/Wacatac.B!ml`) and Kaspersky (`HEUR:Trojan.Win32.Sdum.gen`). Both are generic machine-learning and heuristic verdicts on unsigned, compressed installers, not evidence of malicious code: the application executable and the portable archive are not flagged, and the file matches the SHA256 published in the release notes.
+
+If the browser cancels the download:
+
+1. Open Downloads with `Ctrl+J`.
+2. In Edge, open the `…` menu next to the file, choose **Keep**, then **Show more → Keep anyway**. In Chrome, click the arrow next to the file and choose **Keep**.
+3. If Windows Defender quarantines the file afterwards, open **Windows Security → Virus & threat protection → Protection history**, select the CyberWall entry, and choose **Allow on device**.
+
+The portable archive from the same release is not affected and can be used instead. You can also report the false positive to Microsoft through the [submission form](https://www.microsoft.com/en-us/wdsi/filesubmission) or to Kaspersky through [OpenTIP](https://opentip.kaspersky.com/).
+
 ---
 
 ## Building from Source
