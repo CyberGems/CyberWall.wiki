@@ -4,7 +4,7 @@ Free code signing provided by [SignPath.io](https://about.signpath.io), certific
 
 ## What is signed
 
-Every release of CyberWall is code signed through SignPath Foundation:
+The following files are code signed through SignPath Foundation:
 
 | File | Description |
 |---|---|
@@ -33,7 +33,7 @@ The installer embeds the published files, so the order matters:
 
 ## Artifact metadata
 
-Signed binaries declare the product name `CyberWall` and the product version from `Directory.Build.props`. SignPath enforces these attributes through metadata restrictions, and the release pipeline fails if they do not match.
+Signed binaries declare the product name `CyberWall` and the product version from `Directory.Build.props`. SignPath enforces these attributes through metadata restrictions, and the release pipeline will fail when they do not match.
 
 ## Privacy policy
 
