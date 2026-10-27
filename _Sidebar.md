@@ -12,6 +12,7 @@
 - [System Integration](System-Integration)
 - [Settings](Settings)
 - [Installation & Setup](Installation-and-Setup)
+- [Code signing policy](Code-signing-policy)
 - [FAQ](FAQ)
 
 ---
