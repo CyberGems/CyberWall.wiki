@@ -17,6 +17,17 @@ The tray menu opens the connection log and statistics directly.
 
 ---
 
+## Floating Network Traffic Widget
+
+CyberWall includes a lightweight desktop companion widget that floats above other applications:
+- **Live spline throughput charts**: Displays real-time download and upload speeds with a rolling traffic history graph.
+- **Compact & Expanded modes**: Toggle between a minimal speed pill and an expanded view with charts and session totals.
+- **Always on Top**: Pin the widget above other windows so you can monitor background network activity while working or gaming.
+- **Quick access**: Use the widget menu to jump straight to the full Traffic Monitor or the main window.
+- **Activation**: Open from the title bar `•••` (More options) menu under **"Network widget..."** (`Widget de red...`).
+
+---
+
 ## Traffic Monitor
 
 ### Live Speeds
