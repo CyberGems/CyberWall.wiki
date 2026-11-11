@@ -42,7 +42,7 @@ Popups in the middle of fullscreen are the worst.
 2. Need total silence? Use **Killswitch** for full lockdown.
 3. Switch back to **Ask to Connect** when you are done.
 
-Tip: unanswered prompts auto-block after 5 minutes by default, so walking away is safe.
+Tip: unanswered prompts close after 5 minutes by default without saving a rule (the app stays blocked under default-deny and waits in the Notification Center until you decide). Enable **Auto-block unanswered prompts** in Settings if you want automatic persistent blocking on timeout.
 
 Learn more: [Firewall Engine](Firewall-Engine)
 

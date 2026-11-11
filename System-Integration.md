@@ -31,6 +31,7 @@ Right-click the tray icon for:
 | **Settings** | Open settings window |
 | **Blocked log** | Open the connection log |
 | **Statistics** | Open traffic statistics |
+| **Floating widget** | Show or hide the floating network widget (`master` builds after v2.4.0) |
 | **Help** | Wiki, FAQ, changelog, website, donate, about, check for updates |
 | **Exit** | Close CyberWall |
 

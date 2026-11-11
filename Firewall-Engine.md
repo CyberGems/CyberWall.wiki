@@ -30,7 +30,7 @@ Unknown connections are blocked by default:
 2. The Windows Firewall blocks the connection
 3. CyberWall detects the block and checks for existing rules
 4. If no rule exists → prompt or block
-5. **Allow always** and **Block** become persistent rules; **Allow once** and dismissed prompts apply temporarily (about 10 minutes)
+5. **Allow always** and **Block** save persistent rules; **Allow once** grants temporary access (about 10 minutes), while dismissing or letting a prompt expire holds unknown traffic blocked under default-deny without saving a persistent rule
 
 ---
 
@@ -40,8 +40,8 @@ Unknown connections are blocked by default:
 When an unknown app tries to connect:
 - A popup prompt appears
 - Choose **Block**, **Allow once**, or **Allow always**
-- **Allow once** and dismissed prompts are temporary (about 10 minutes); **Allow always** and **Block** save a persistent rule
-- Auto-block timeout for unanswered prompts
+- **Allow once** is temporary (about 10 minutes); **Allow always** and **Block** save a persistent rule; dismissing or letting a prompt expire keeps the app blocked under default-deny, logs a pending decision, and asks again after a 60-second cooldown
+- Optional auto-block timeout for unanswered prompts (off by default; configurable in Settings)
 
 ### Block All
 Silently blocks all unknown connections:
@@ -166,16 +166,14 @@ Maps Edge WebView2 runtime processes back to their host applications.
 ## Auto-Block Timeout
 
 ### Configuration
-When a prompt is not answered:
-- **Enabled** — Auto-block after timeout
-- **Duration** — 30 seconds to 30 minutes (default: 5 minutes)
-- **Action** — Block the connection
+When a prompt is not answered within the prompt timeout (30 seconds to 30 minutes; default: 5 minutes):
+- **Default behavior (Auto-block off)**: The prompt closes without saving a rule. The application stays blocked under the default-deny policy (with a temporary hold on the pending connection), appears as **Waiting for your decision** in the Notification Center, and prompts again after a 60-second cooldown on its next connection attempt.
+- **Opt-in Auto-Block (Auto-block on in Settings)**: CyberWall automatically creates a persistent block rule when the timer expires and can show an Auto-Block alert toast.
 
 ### Use Case
-Prevents indefinite prompts:
-- If you step away from the computer
-- If a prompt appears during a fullscreen app
-- Reduces unwanted background connections
+Prevents indefinite popups on screen:
+- Keeps unknown background connections blocked while you step away from the computer (with auto-block either off or on)
+- Lets you enable persistent automatic blocking in Settings if you want unanswered prompts saved as permanent block rules immediately
 
 ---
 

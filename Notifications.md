@@ -21,7 +21,10 @@ Toasts appear as compact notifications:
 | **App Info** | Application version changed |
 | **Internet Event** | Connectivity lost/restored |
 | **Protection Event** | Protection turned on/off |
-| **Auto-Block** | Unanswered prompt timed out |
+| **Auto-Block** | Unanswered prompt timed out while auto-block is enabled in Settings |
+
+### Notification Center
+Open **Notifications** from the main window or tray menu to review recent alerts and act on unresolved events, including **Waiting for your decision** (`PendingDecision`) items created when prompts are dismissed or expire without auto-block (with inline **Allow** and **Block** actions).
 
 ### Notification Settings
 | Setting | Description |
@@ -31,7 +34,7 @@ Toasts appear as compact notifications:
 | **App info alerts** | Version change notifications |
 | **Internet alerts** | Connectivity notifications |
 | **Protection alerts** | Protection on/off notifications |
-| **Auto-block alerts** | Timeout notifications |
+| **Auto-block alerts** | Timeout notifications (active when auto-block is enabled in Settings) |
 
 ---
 
@@ -58,13 +61,13 @@ Each prompt shows:
 | **Allow always** | Permit the app and save a persistent rule |
 | **Allow once** | Permit temporarily (about 10 minutes) |
 | **Block** | Block the app and save a persistent rule |
-| **Dismiss** | Close without saving (temporary block) |
+| **Dismiss** | Close without saving a rule (keeps the app blocked under default-deny, records a pending decision in Notification Center, and reprompts after a 60-second cooldown) |
 
 ### Auto-Block Timer
-A countdown timer shows:
-- Time remaining before auto-block
-- Visual progress indicator
-- Configurable timeout (30s – 30min)
+A countdown timer on the prompt shows:
+- With **Auto-block unanswered prompts** off (default): time remaining before the prompt closes without saving a rule, keeping the app blocked under default-deny until its next connection attempt
+- With **Auto-block unanswered prompts** enabled in Settings: time remaining before a persistent block rule is saved automatically
+- Configurable timeout (30 seconds to 30 minutes; default: 5 minutes)
 
 ---
 

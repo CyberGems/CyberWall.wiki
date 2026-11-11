@@ -25,8 +25,8 @@ CyberWall provides extensive configuration options accessible from the Settings 
 | Setting | Description |
 |---|---|
 | **Firewall enabled** | Master toggle |
-| **Auto-block enabled** | Auto-block unanswered prompts |
-| **Auto-block seconds** | Timeout before auto-block (30-1800s) |
+| **Auto-block unanswered prompts** | Optional (off by default). When on, timeout saves a persistent block rule; when off, prompts close without blocking and ask again later |
+| **Prompt timeout** | Duration before an unanswered prompt closes or auto-blocks (30 seconds to 30 minutes; default: 5 minutes) |
 
 > Firewall modes (Ask / Block All / Killswitch) are switched from the main window toolbar, not from Settings.
 
@@ -40,7 +40,7 @@ CyberWall provides extensive configuration options accessible from the Settings 
 | **App info alerts** | Version change notifications |
 | **Internet alerts** | Connectivity notifications |
 | **Protection alerts** | Protection on/off notifications |
-| **Auto-block alerts** | Timeout notifications |
+| **Auto-block alerts** | Timeout notifications (only active when auto-block is enabled) |
 
 ---
 

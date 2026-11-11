@@ -24,7 +24,7 @@ CyberWall includes a lightweight desktop companion widget that floats above othe
 - **Compact & Expanded modes**: Toggle between a minimal speed pill and an expanded view with charts and session totals.
 - **Always on Top**: Pin the widget above other windows so you can monitor background network activity while working or gaming.
 - **Quick access**: Use the widget menu to jump straight to the full Traffic Monitor or the main window.
-- **Activation**: Open from the title bar `•••` (More options) menu under **"Network widget..."** (`Widget de red...`).
+- **Activation**: Open from the title bar `•••` (More options) menu under **"Network widget..."** (`Widget de red...`). Builds on `master` after v2.4.0 also provide a dedicated **Toggle floating network widget** button in the title bar and a **Floating widget** toggle in the system tray menu.
 
 ---
 
