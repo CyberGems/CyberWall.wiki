@@ -11,24 +11,36 @@ CyberWall provides extensive configuration options accessible from the Settings 
 |---|---|
 | **Language** | English / Spanish |
 | **Theme** | CyberWall / Dark / Light |
-| **Traffic animation** | FluidStream / Glow Pulse / Static (Disabled) |
+| **Network adapter** | Automatic active adapter or a specific network interface for live graphs and the floating widget |
 | **Run at startup** | Launch with Windows |
 | **Start minimized** | Start in system tray |
 | **Minimize to tray** | Close button minimizes |
+| **Show CyberGems recommendations** | Toggle suite recommendations in settings/about surfaces |
 | **Auto-check updates** | Check for updates on startup |
 | **Play sound on prompt** | Alert sound for popups |
 | **Custom sound path** | Custom audio file |
 
 ---
 
-### Firewall
+### Firewall & Rules
 | Setting | Description |
 |---|---|
-| **Firewall enabled** | Master toggle |
+| **Firewall enabled** | Master toggle (main window) |
 | **Auto-block unanswered prompts** | Optional (off by default). When on, timeout saves a persistent block rule; when off, prompts close without blocking and ask again later |
 | **Prompt timeout** | Duration before an unanswered prompt closes or auto-blocks (30 seconds to 30 minutes; default: 5 minutes) |
+| **Clear all rules** | Remove all saved rules (automatically records a safety backup beforehand) |
 
 > Firewall modes (Ask / Block All / Killswitch) are switched from the main window toolbar, not from Settings.
+
+---
+
+### Backups
+| Setting | Description |
+|---|---|
+| **Automatic backups** | Create automatic `.cwbackup` snapshots of rules and settings (`On change`, `Daily`, or `Weekly`) |
+| **Retention** | Keep between `1` and `7` automatic snapshots (default: `3`) |
+| **Backup folder** | Customize the storage directory for `.cwbackup` files |
+| **Manual Backup / Restore** | Create an immediate `.cwbackup` snapshot or open the selective restore modal to restore rules and/or preferences from any snapshot or external `.cwbackup` file |
 
 ---
 

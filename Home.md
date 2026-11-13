@@ -6,7 +6,7 @@
 
 **CyberWall** is a modern, high-performance, per-application firewall for Windows, built on the Windows Filtering Platform (WFP) and the Windows Firewall that ship with the operating system. It uses a default-deny (whitelist) architecture that intercepts unknown network connections and displays interactive real-time prompts per application.
 
-The main window embeds five tabs: Firewall, Traffic Monitor, Connections Log, Statistics, and Settings.
+The main window embeds five primary tabs (Firewall, Traffic Monitor, Connections Log, Statistics, and Settings) along with integrated Notifications and About views.
 
 Here you can learn about the functions and detailed usage of CyberWall.
 

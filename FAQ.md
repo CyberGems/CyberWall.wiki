@@ -56,11 +56,11 @@ CyberWall automatically resolves companion executables. For example, if you allo
 Yes. In the main window rules list, right-click any rule (or open the Edit rule dialog) to change its inbound/outbound verdicts.
 
 ### How do I backup rules?
-Copy the rules file while CyberWall is closed:
+Use the built-in backup system in **Settings → Backups** to create automatic or manual `.cwbackup` snapshots (containing rules, preferences, or both) with SHA-256 verification and selective restore. You can also copy the raw rules file while CyberWall is closed:
 ```
 %ProgramData%\CyberWall\rules.json
 ```
-Restore it to the same location to recover your rules.
+Restore a `.cwbackup` snapshot via **Restore** in Settings, or place `rules.json` back in `%ProgramData%\CyberWall\` to recover your rules.
 
 ---
 

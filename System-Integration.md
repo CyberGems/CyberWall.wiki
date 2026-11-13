@@ -26,13 +26,15 @@ Right-click the tray icon for:
 | Action | Description |
 |---|---|
 | **Protection switch** | Turn filtering on/off (shows current mode) |
-| **Open CyberWall** | Show the main window |
-| **Notifications** | Open the notification center |
-| **Settings** | Open settings window |
-| **Blocked log** | Open the connection log |
-| **Statistics** | Open traffic statistics |
-| **Floating widget** | Show or hide the floating network widget (`master` builds after v2.4.0) |
+| **Show / Hide CyberWall** | Toggle the main window visibility |
+| **Notifications** | Open the integrated Notifications tab |
+| **Settings** | Open the Settings tab |
+| **Blocked log** | Open the Connections Log tab |
+| **Statistics** | Open the Statistics tab |
+| **Floating widget** | Show or hide the floating network traffic widget |
+| **Pause floating alerts** | Temporarily silence toast alerts (15 minutes, 1 hour, or until restart) |
 | **Help** | Wiki, FAQ, changelog, website, donate, about, check for updates |
+| **More from CyberGems** | Browse other CyberGems desktop apps |
 | **Exit** | Close CyberWall |
 
 ---
@@ -105,8 +107,8 @@ Close button behavior:
 | **Auto-check** | Check for updates on startup (on/off) |
 
 ### Manual Update
-1. Tray menu → Help → **Check for Updates**
-2. Or: use the About modal update manager
+1. Tray menu → Help → **Check for Updates**, or title bar `•••` menu → **Check for updates...** (`Ctrl+Shift+U`)
+2. Or: check the inline update bar inside the **About** tab (`F1`)
 3. Or: download the latest installer from releases
 
 ---

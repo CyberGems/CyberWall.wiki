@@ -24,7 +24,17 @@ Toasts appear as compact notifications:
 | **Auto-Block** | Unanswered prompt timed out while auto-block is enabled in Settings |
 
 ### Notification Center
-Open **Notifications** from the main window or tray menu to review recent alerts and act on unresolved events, including **Waiting for your decision** (`PendingDecision`) items created when prompts are dismissed or expire without auto-block (with inline **Allow** and **Block** actions).
+Open **Notifications** from the main window title bar (`Alt+N`) or tray menu to review alerts inside the integrated Notification Center tab:
+- **Sort options**: Sort alerts by **Date**, **Type**, or **App**
+- **Individual dismiss**: Hover over any notification card to reveal the close (`X`) button and remove/mark it read individually
+- **Pending decisions**: Act directly on **Waiting for your decision** (`PendingDecision`) items created when prompts are dismissed or expire without auto-block (inline **Allow** and **Block** actions)
+
+### Timed Alert Pauses
+Need temporary quiet without changing notification preferences? Pause floating toast alerts from the system tray menu (**Pause floating alerts**):
+- **15 minutes**
+- **1 hour**
+- **Until restart**
+- **Resume** immediately from the tray menu or the status banner inside Settings → Notifications
 
 ### Notification Settings
 | Setting | Description |

@@ -84,7 +84,7 @@ You want protection without constant interruptions.
 2. Turn off alert types you do not need, like version or protection notices.
 3. Keep the prompt sound on, or set a custom chime you actually notice.
 
-Tip: rules live in one JSON file, easy to back up before reinstalling Windows.
+Tip: enable automatic `.cwbackup` snapshots or restore rules and preferences anytime from **Settings → Backups** before changing hardware or reinstalling Windows.
 
 Learn more: [Notifications](Notifications), [Settings](Settings)
 
