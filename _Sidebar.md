@@ -1,6 +1,25 @@
 ## CyberWall Wiki
 
-**English** · [Español](Home-es)
+[English](Home) · [Español](Home-es)
+
+<details>
+<summary>Español — índice</summary>
+
+### [Inicio](Home-es)
+
+**Empieza aquí**
+- [¿Cómo se usa CyberWall?](How-Do-You-Use-es)
+
+- [Motor del cortafuegos](Firewall-Engine-es)
+- [Supervisión de conexiones](Connection-Monitoring-es)
+- [Monitor de tráfico y estadísticas](Traffic-Monitor-Statistics-es)
+- [Notificaciones](Notifications-es)
+- [Integración con el sistema](System-Integration-es)
+- [Configuración](Settings-es)
+- [Instalación y configuración](Installation-and-Setup-es)
+- [Política de firma de código](Code-signing-policy-es)
+- [Preguntas frecuentes](FAQ-es)
+</details>
 
 ### [Home](Home)
 
