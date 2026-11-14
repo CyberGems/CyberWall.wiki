@@ -5,9 +5,7 @@
 
 ### [Inicio](Home-es)
 
-**Empieza aquí**
 - [¿Cómo se usa CyberWall?](How-Do-You-Use-es)
-
 - [Motor del cortafuegos](Firewall-Engine-es)
 - [Supervisión de conexiones](Connection-Monitoring-es)
 - [Monitor de tráfico y estadísticas](Traffic-Monitor-Statistics-es)
@@ -21,9 +19,7 @@
 
 ### [Home](Home)
 
-**Start Here**
 - [How Do You Use CyberWall?](How-Do-You-Use)
-
 - [Firewall Engine](Firewall-Engine)
 - [Connection Monitoring](Connection-Monitoring)
 - [Traffic Monitor & Statistics](Traffic-Monitor-Statistics)
