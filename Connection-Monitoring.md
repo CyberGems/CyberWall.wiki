@@ -1,3 +1,5 @@
+**English** · [Español](Connection-Monitoring-es)
+
 # Connection Monitoring
 
 CyberWall provides real-time connection monitoring with a detailed log viewer and network speed tracking.

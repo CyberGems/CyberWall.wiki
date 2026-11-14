@@ -1,3 +1,5 @@
+**English** · [Español](Firewall-Engine-es)
+
 # Firewall Engine
 
 CyberWall applies a default-deny architecture using the filtering engine that is already part of Windows. It does not install any driver of its own.

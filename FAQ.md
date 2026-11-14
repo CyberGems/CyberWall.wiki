@@ -1,3 +1,5 @@
+**English** · [Español](FAQ-es)
+
 # Frequently Asked Questions
 
 General questions about CyberWall features, configuration, and troubleshooting.

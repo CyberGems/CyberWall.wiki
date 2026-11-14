@@ -1,5 +1,7 @@
 ## CyberWall Wiki
 
+**English** · [Español](Home-es)
+
 ### [Home](Home)
 
 **Start Here**

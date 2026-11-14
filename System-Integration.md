@@ -1,3 +1,5 @@
+**English** · [Español](System-Integration-es)
+
 # System Integration
 
 CyberWall integrates deeply with Windows through system tray, Windows Service, and auto-start capabilities.

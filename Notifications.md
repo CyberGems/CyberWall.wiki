@@ -1,3 +1,5 @@
+**English** · [Español](Notifications-es)
+
 # Notifications
 
 CyberWall provides GlassWire-style toast alerts and interactive popup prompts for network events.

@@ -1,3 +1,5 @@
+**English** · [Español](Installation-and-Setup-es)
+
 # Installation & Setup
 
 This guide covers installing CyberWall, building from source, and running as a Windows Service.
