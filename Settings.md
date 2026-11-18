@@ -64,7 +64,7 @@ CyberWall provides extensive configuration options accessible from the Settings 
 | Theme | Description |
 |---|---|
 | **CyberWall** | Default theme with neon accents |
-| **Dark** | Standard dark theme |
+| **Gray** | Neutral gray theme |
 | **Light** | Light color scheme |
 
 ### Theme Features

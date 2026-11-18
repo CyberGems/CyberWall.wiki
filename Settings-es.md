@@ -64,7 +64,7 @@ CyberWall ofrece numerosas opciones de configuración desde la pestaña Configur
 | Tema | Descripción |
 |---|---|
 | **CyberWall** | Tema predeterminado con acentos neón |
-| **Oscuro** | Tema oscuro estándar |
+| **Gris** | Tema gris neutro |
 | **Claro** | Esquema de colores claro |
 
 ### Funciones de los temas
