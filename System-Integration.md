@@ -8,36 +8,7 @@ CyberWall integrates deeply with Windows through system tray, Windows Service, a
 
 ## System Tray
 
-### Tray Icon
-The system tray icon shows:
-- Current firewall mode (color-coded)
-- Network activity indicator
-- Right-click context menu
-
-### Icon States
-| State | Appearance |
-|---|---|
-| **Active** | Cyan shield, filtering enabled |
-| **Disabled** | Grey shield, filtering is off |
-| **Enforced by the service** | Cyan shield, the tooltip names the Windows service |
-
-The tooltip states whether the filtering is active, and closing the window to the tray shows a one-time notice explaining that the traffic keeps being filtered in the background.
-
-### Context Menu
-Right-click the tray icon for:
-| Action | Description |
-|---|---|
-| **Protection switch** | Turn filtering on/off (shows current mode) |
-| **Show / Hide CyberWall** | Toggle the main window visibility |
-| **Notifications** | Open the integrated Notifications tab |
-| **Settings** | Open the Settings tab |
-| **Blocked log** | Open the Connections Log tab |
-| **Statistics** | Open the Statistics tab |
-| **Floating widget** | Show or hide the floating network traffic widget |
-| **Pause floating alerts** | Temporarily silence toast alerts (15 minutes, 1 hour, or until restart) |
-| **Help** | Wiki, FAQ, changelog, website, donate, about, check for updates |
-| **More from CyberGems** | Browse other CyberGems desktop apps |
-| **Exit** | Close CyberWall |
+See [System Tray](System-Tray) for the icon states, every menu entry and the alert pause options.
 
 ---
 

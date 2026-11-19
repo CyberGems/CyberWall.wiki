@@ -8,36 +8,7 @@ CyberWall se integra profundamente con Windows mediante la bandeja del sistema, 
 
 ## Bandeja del sistema
 
-### Icono de la bandeja
-El icono de la bandeja del sistema muestra:
-- El modo actual del cortafuegos (con colores distintivos)
-- Un indicador de actividad de red
-- Un menú contextual al hacer clic derecho
-
-### Estados del icono
-| Estado | Apariencia |
-|---|---|
-| **Activo** | Escudo cian, filtrado activado |
-| **Desactivado** | Escudo gris, filtrado apagado |
-| **Aplicado por el servicio** | Escudo cian, la información sobre herramienta nombra el servicio de Windows |
-
-La información sobre herramienta indica si el filtrado está activo, y al cerrar la ventana hacia la bandeja se muestra una vez un aviso que explica que el tráfico sigue filtrándose en segundo plano.
-
-### Menú contextual
-Haz clic derecho sobre el icono de la bandeja para ver:
-| Acción | Descripción |
-|---|---|
-| **Interruptor de protección** | Activa o desactiva el filtrado (muestra el modo actual) |
-| **Mostrar / Ocultar CyberWall** | Alterna la visibilidad de la ventana principal |
-| **Notificaciones** | Abre la pestaña integrada de Notificaciones |
-| **Configuración** | Abre la pestaña Configuración |
-| **Registro de bloqueos** | Abre la pestaña Registro de conexiones |
-| **Estadísticas** | Abre la pestaña Estadísticas |
-| **Widget flotante** | Muestra u oculta el widget flotante de tráfico de red |
-| **Pausar avisos flotantes** | Silencia temporalmente los avisos emergentes (15 minutos, 1 hora o hasta el reinicio) |
-| **Ayuda** | Wiki, FAQ, historial de cambios, web, donaciones, acerca de, buscar actualizaciones |
-| **Más de CyberGems** | Explora otras aplicaciones de escritorio de CyberGems |
-| **Salir** | Cierra CyberWall |
+Consulta [Bandeja del sistema](System-Tray-es) para los estados del icono, todas las entradas del menú y las opciones de pausa de avisos.
 
 ---
 
