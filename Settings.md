@@ -2,81 +2,65 @@
 
 # Settings
 
-CyberWall provides extensive configuration options accessible from the Settings tab of the main window.
+CyberWall's preferences live in the **Settings** tab of the main window, grouped into four blocks: **General & Appearance**, **Location & Alerts**, **System**, and **Backups**. Changes apply and save immediately.
+
+Firewall modes (**Ask**, **Block all**, **Killswitch**) are switched from the main window toolbar, not from Settings.
 
 ---
 
-## Settings Categories
+## General & Appearance
 
-### General
 | Setting | Description |
 |---|---|
-| **Language** | English / Spanish |
-| **Theme** | CyberWall / Dark / Light |
-| **Network adapter** | Automatic active adapter or a specific network interface for live graphs and the floating widget |
-| **Run at startup** | Launch with Windows |
-| **Start minimized** | Start in system tray |
-| **Minimize to tray** | Close button minimizes |
-| **Show CyberGems recommendations** | Toggle suite recommendations in settings/about surfaces |
-| **Auto-check updates** | Check for updates on startup |
-| **Play sound on prompt** | Alert sound for popups |
-| **Custom sound path** | Custom audio file |
+| **Interface Language** | Español (Spanish) or English, applied to windows, notifications, menus and metrics |
+| **Application Theme** | **CyberWall** (default), **Gray** or **Light** theme cards; applied instantly without restarting |
 
 ---
 
-### Firewall & Rules
+## Location & Alerts
+
 | Setting | Description |
 |---|---|
-| **Firewall enabled** | Master toggle (main window) |
-| **Auto-block unanswered prompts** | Optional (off by default). When on, timeout saves a persistent block rule; when off, prompts close without blocking and ask again later |
-| **Prompt timeout** | Duration before an unanswered prompt closes or auto-blocks (30 seconds to 30 minutes; default: 5 minutes) |
-| **Clear all rules** | Remove all saved rules (automatically records a safety backup beforehand) |
+| **Notification position** | Eight positions: four corners, top/bottom center, and the left and right edges. Bottom right by default |
+| **Notification monitor** | The active monitor under the cursor (default) or a specific display |
+| **Preview** | Sends a test notification to check placement and appearance |
+| **Play sound on network prompts** | Plays a soft tone when an application asks for network access; on by default |
+| **Custom sound** | **Browse…** picks an audio file and **Reset** returns to the default sound |
+| **App updates and changes** | Toast when an application changes version or is rebuilt on disk; on by default |
+| **Internet disconnects and restores** | Toast when connectivity drops or returns; on by default |
+| **Protection state changes** | Toast when protection is turned on or off; on by default |
+| **Automatic block timeout** | Toast when an unanswered connection is auto-blocked; on by default and only relevant while auto-block is enabled |
+| **Network adapter** | Automatic primary-adapter detection or a pinned adapter for the live graphs and telemetry |
 
-> Firewall modes (Ask / Block All / Killswitch) are switched from the main window toolbar, not from Settings.
+Interactive permission prompts are always shown and are never paused; the category switches only control the regular floating toasts, which are also listed in the Notifications panel.
 
 ---
 
-### Backups
+## System
 
-Automatic snapshots, retention, the backup folder and manual backup or selective restore are documented in [Backup](Backup).
-
-### Notifications
 | Setting | Description |
 |---|---|
-| **Position** | Screen position for toasts (8 positions) |
-| **Monitor** | Target monitor (default follows the cursor) |
-| **App info alerts** | Version change notifications |
-| **Internet alerts** | Connectivity notifications |
-| **Protection alerts** | Protection on/off notifications |
-| **Auto-block alerts** | Timeout notifications (only active when auto-block is enabled) |
+| **Run at startup** | Launch CyberWall when you sign in to Windows; on by default |
+| **Start minimized** | Start hidden in the system tray; on by default |
+| **Send to tray on close** | The close button hides the window instead of exiting; on by default |
+| **Show CyberGems recommendations** | Show the CyberGems app catalog in the tray menu and About; on by default |
+| **Block unanswered prompts** | Off by default. On: an unanswered prompt saves a persistent block rule when time runs out. Off: the prompt closes without blocking and asks again on the next connection |
+| **Prompt timeout** | 30 seconds, 1, 2, 5 (default), 10, 15 or 30 minutes |
+| **Clear all rules** | Removes every program rule from the firewall list; a safety backup is recorded first |
+
+The firewall master switch lives in the main window. Automatic update checks are configured in **About**, not in Settings.
 
 ---
 
-## Themes
+## Backups
 
-### Available Themes
-| Theme | Description |
+| Setting | Description |
 |---|---|
-| **CyberWall** | Default theme with neon accents |
-| **Gray** | Neutral gray theme |
-| **Light** | Light color scheme |
+| **Automatic backups** | On by default |
+| **Backup frequency** | On change, daily (default) or weekly |
+| **Copies to keep** | 1 to 7; 3 by default |
+| **Backup folder** | Default location or a chosen folder; **Browse…**, **Open** and **Reset** manage it |
+| **Back up now** | Creates a manual `.cwbackup` copy |
+| **Restore…** | Restores a chosen copy |
 
-### Theme Features
-- Visual theme cards in settings
-- Instant application
-
----
-
-## Language
-
-### Bilingual Support
-| Language | Status |
-|---|---|
-| **English** | Full support |
-| **Spanish** | Full support |
-
-### Switching Language
-1. Go to Settings → General
-2. Select **Language**
-3. Choose English or Spanish
-4. Changes apply instantly
+Automatic snapshots, retention and selective restore are documented in [Backup](Backup).

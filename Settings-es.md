@@ -2,81 +2,65 @@
 
 # Configuración
 
-CyberWall ofrece numerosas opciones de configuración desde la pestaña Configuración de la ventana principal.
+Las preferencias de CyberWall viven en la pestaña **Configuración** de la ventana principal, agrupadas en cuatro bloques: **General y Apariencia**, **Ubicación y Alertas**, **Sistema** y **Respaldos**. Los cambios se aplican y se guardan de inmediato.
+
+Los modos del cortafuegos (**Preguntar**, **Bloquear todo**, **Killswitch**) se cambian desde la barra de herramientas de la ventana principal, no desde Configuración.
 
 ---
 
-## Categorías de ajustes
+## General y Apariencia
 
-### General
 | Ajuste | Descripción |
 |---|---|
-| **Idioma** | Inglés / Español |
-| **Tema** | CyberWall / Oscuro / Claro |
-| **Adaptador de red** | Adaptador activo automático o una interfaz concreta para los gráficos en vivo y el widget flotante |
-| **Ejecutar al iniciar Windows** | Arrancar con Windows |
-| **Iniciar minimizado** | Arrancar en la bandeja del sistema |
-| **Minimizar a la bandeja** | El botón de cierre minimiza |
-| **Mostrar recomendaciones de CyberGems** | Activa o desactiva las recomendaciones de la suite en las superficies de configuración y Acerca de |
-| **Buscar actualizaciones automáticamente** | Comprobar actualizaciones al iniciar |
-| **Reproducir sonido al avisar** | Sonido de alerta para las ventanas de decisión |
-| **Ruta de sonido personalizado** | Archivo de audio personalizado |
+| **Idioma de la interfaz** | Español (Spanish) o English, aplicado a ventanas, notificaciones, menús y métricas |
+| **Tema de la aplicación** | Tarjetas de tema **CyberWall** (predeterminado), **Gris** o **Claro**; se aplica al instante sin reiniciar |
 
 ---
 
-### Cortafuegos y reglas
+## Ubicación y Alertas
+
 | Ajuste | Descripción |
 |---|---|
-| **Cortafuegos activado** | Interruptor general (ventana principal) |
-| **Bloquear automáticamente los avisos sin respuesta** | Opcional (desactivado por defecto). Activado, el tiempo de espera guarda una regla de bloqueo persistente; desactivado, las ventanas se cierran sin bloquear y vuelven a preguntar más tarde |
-| **Tiempo de espera del aviso** | Duración antes de que un aviso sin respuesta se cierre o se bloquee automáticamente (de 30 segundos a 30 minutos; por defecto, 5 minutos) |
-| **Borrar todas las reglas** | Elimina todas las reglas guardadas (antes se crea automáticamente una copia de seguridad) |
+| **Posición de notificación** | Ocho posiciones: cuatro esquinas, centro superior e inferior, y los bordes izquierdo y derecho. Abajo a la derecha por defecto |
+| **Monitor de notificación** | El monitor activo bajo el cursor (predeterminado) o una pantalla concreta |
+| **Vista previa** | Envía un aviso de prueba para comprobar la posición y el aspecto |
+| **Reproducir sonido en avisos de red** | Emite un tono suave cuando una aplicación solicita acceso a la red; activado por defecto |
+| **Sonido personalizado** | **Examinar…** elige un archivo de audio y **Restablecer** vuelve al sonido predeterminado |
+| **Actualizaciones y cambios de aplicaciones** | Aviso cuando una aplicación cambia de versión o se recompila en disco; activado por defecto |
+| **Corte y restablecimiento de internet** | Aviso cuando se corta o vuelve la conexión; activado por defecto |
+| **Cambios de estado de protección** | Aviso al activar o desactivar la protección; activado por defecto |
+| **Bloqueo automático por tiempo** | Aviso cuando se bloquea automáticamente una conexión sin responder; activado por defecto y solo relevante con el bloqueo automático activo |
+| **Adaptador de red** | Detección automática del adaptador principal o un adaptador fijado para los gráficos de velocidad y la telemetría |
 
-> Los modos del cortafuegos (Preguntar / Bloquear todo / Killswitch) se cambian desde la barra de herramientas de la ventana principal, no desde Configuración.
+Las solicitudes interactivas de permiso siempre se muestran y nunca se pausan; los interruptores de categoría solo controlan los avisos flotantes regulares, que también aparecen en el panel de Notificaciones.
 
 ---
 
-### Respaldos
+## Sistema
 
-Las instantáneas automáticas, la retención, la carpeta de copias y la copia manual o restauración selectiva están documentadas en [Copias de seguridad](Backup-es).
-
-### Notificaciones
 | Ajuste | Descripción |
 |---|---|
-| **Posición** | Posición en pantalla de los avisos emergentes (8 posiciones) |
-| **Monitor** | Monitor de destino (por defecto sigue al cursor) |
-| **Avisos de información de la app** | Notificaciones de cambio de versión |
-| **Avisos de internet** | Notificaciones de conectividad |
-| **Avisos de protección** | Notificaciones de activación o desactivación de la protección |
-| **Avisos de bloqueo automático** | Notificaciones por tiempo de espera (solo activas cuando el bloqueo automático está activado) |
+| **Ejecutar al iniciar Windows** | Inicia CyberWall al iniciar sesión en Windows; activado por defecto |
+| **Iniciar minimizado** | Arranca oculto en la bandeja del sistema; activado por defecto |
+| **Enviar a la bandeja al cerrar** | El botón de cierre oculta la ventana en lugar de salir; activado por defecto |
+| **Mostrar recomendaciones de CyberGems** | Muestra el catálogo de aplicaciones CyberGems en el menú de la bandeja y en Acerca de; activado por defecto |
+| **Bloquear avisos sin respuesta** | Desactivado por defecto. Activado: el aviso sin respuesta guarda una regla de bloqueo persistente al agotarse el tiempo. Desactivado: se cierra sin bloquear y vuelve a preguntar en la próxima conexión |
+| **Tiempo de espera del aviso** | 30 segundos, 1, 2, 5 (predeterminado), 10, 15 o 30 minutos |
+| **Limpiar todas las reglas** | Elimina todas las reglas de programas de la lista del cortafuegos; antes se guarda una copia de seguridad |
+
+El interruptor general del cortafuegos está en la ventana principal. La comprobación automática de actualizaciones se configura en **Acerca de**, no en Configuración.
 
 ---
 
-## Temas
+## Respaldos
 
-### Temas disponibles
-| Tema | Descripción |
+| Ajuste | Descripción |
 |---|---|
-| **CyberWall** | Tema predeterminado con acentos neón |
-| **Gris** | Tema gris neutro |
-| **Claro** | Esquema de colores claro |
+| **Respaldos automáticos** | Activados por defecto |
+| **Frecuencia de respaldo** | Con cambios, diaria (predeterminada) o semanal |
+| **Copias a conservar** | De 1 a 7; 3 por defecto |
+| **Carpeta de respaldos** | Ubicación predeterminada o una carpeta elegida; **Examinar…**, **Abrir** y **Restablecer** la gestionan |
+| **Respaldar ahora** | Crea una copia manual `.cwbackup` |
+| **Restaurar…** | Restaura una copia elegida |
 
-### Funciones de los temas
-- Tarjetas visuales de temas en la configuración
-- Aplicación instantánea
-
----
-
-## Idioma
-
-### Compatibilidad bilingüe
-| Idioma | Estado |
-|---|---|
-| **Inglés** | Compatibilidad completa |
-| **Español** | Compatibilidad completa |
-
-### Cambiar de idioma
-1. Ve a Configuración → General
-2. Selecciona **Idioma**
-3. Elige inglés o español
-4. Los cambios se aplican al instante
+Las instantáneas automáticas, la retención y la restauración selectiva están documentadas en [Copias de seguridad](Backup-es).
