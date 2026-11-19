@@ -37,14 +37,8 @@ CyberWall provides extensive configuration options accessible from the Settings 
 ---
 
 ### Backups
-| Setting | Description |
-|---|---|
-| **Automatic backups** | Create automatic `.cwbackup` snapshots of rules and settings (`On change`, `Daily`, or `Weekly`) |
-| **Retention** | Keep between `1` and `7` automatic snapshots (default: `3`) |
-| **Backup folder** | Customize the storage directory for `.cwbackup` files |
-| **Manual Backup / Restore** | Create an immediate `.cwbackup` snapshot or open the selective restore modal to restore rules and/or preferences from any snapshot or external `.cwbackup` file |
 
----
+Automatic snapshots, retention, the backup folder and manual backup or selective restore are documented in [Backup](Backup).
 
 ### Notifications
 | Setting | Description |

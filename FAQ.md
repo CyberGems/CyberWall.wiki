@@ -64,7 +64,7 @@ Use the built-in backup system in **Settings → Backups** to create automatic o
 ```
 Restore a `.cwbackup` snapshot via **Restore** in Settings, or place `rules.json` back in `%ProgramData%\CyberWall\` to recover your rules.
 
----
+--- See [Backup](Backup) for the settings involved.
 
 ## Prompts
 

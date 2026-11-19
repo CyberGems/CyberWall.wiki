@@ -37,14 +37,8 @@ CyberWall ofrece numerosas opciones de configuración desde la pestaña Configur
 ---
 
 ### Respaldos
-| Ajuste | Descripción |
-|---|---|
-| **Copias de seguridad automáticas** | Crea instantáneas `.cwbackup` automáticas de reglas y ajustes (**Al cambiar**, **Diaria** o **Semanal**) |
-| **Retención** | Conserva entre `1` y `7` instantáneas automáticas (por defecto, `3`) |
-| **Carpeta de respaldos** | Personaliza el directorio donde se guardan los archivos `.cwbackup` |
-| **Copia manual / Restaurar** | Crea una instantánea `.cwbackup` inmediata o abre el cuadro de restauración selectiva para recuperar reglas, preferencias o ambas desde cualquier instantánea o archivo `.cwbackup` externo |
 
----
+Las instantáneas automáticas, la retención, la carpeta de copias y la copia manual o restauración selectiva están documentadas en [Copias de seguridad](Backup-es).
 
 ### Notificaciones
 | Ajuste | Descripción |

@@ -64,7 +64,7 @@ Usa el sistema de copias integrado en **Configuración → Respaldos** para crea
 ```
 Restaura una instantánea `.cwbackup` mediante **Restaurar** en Configuración, o vuelve a colocar `rules.json` en `%ProgramData%\CyberWall\` para recuperar tus reglas.
 
----
+--- Consulta [Copias de seguridad](Backup-es) para los ajustes implicados.
 
 ## Ventanas de decisión
 
