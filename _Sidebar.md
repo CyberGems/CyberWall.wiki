@@ -5,32 +5,46 @@
 
 ### [Inicio](Home-es)
 
+**Primeros pasos**
 - [¿Cómo se usa CyberWall?](How-Do-You-Use-es)
+
+**Funciones principales**
 - [Motor del cortafuegos](Firewall-Engine-es)
 - [Supervisión de conexiones](Connection-Monitoring-es)
 - [Monitor de tráfico y estadísticas](Traffic-Monitor-Statistics-es)
 - [Notificaciones](Notifications-es)
 - [Integración con el sistema](System-Integration-es)
+
+**Configuración**
 - [Configuración](Settings-es)
 - [Bandeja del sistema](System-Tray-es)
 - [Copias de seguridad](Backup-es)
 - [Instalación y configuración](Installation-and-Setup-es)
+
+**Referencia**
 - [Política de firma de código](Code-signing-policy-es)
 - [Preguntas frecuentes](FAQ-es)
 </details>
 
 ### [Home](Home)
 
+**Getting Started**
 - [How Do You Use CyberWall?](How-Do-You-Use)
+
+**Core Features**
 - [Firewall Engine](Firewall-Engine)
 - [Connection Monitoring](Connection-Monitoring)
 - [Traffic Monitor & Statistics](Traffic-Monitor-Statistics)
 - [Notifications](Notifications)
 - [System Integration](System-Integration)
+
+**Configuration**
 - [Settings](Settings)
 - [System Tray](System-Tray)
 - [Backup](Backup)
 - [Installation & Setup](Installation-and-Setup)
+
+**Reference**
 - [Code signing policy](Code-signing-policy)
 - [FAQ](FAQ)
 
