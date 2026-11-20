@@ -52,7 +52,11 @@ To continue:
 
 ### Antivirus False Positives
 
-Some engines flag the installer from time to time, most often Microsoft (`Trojan:Win32/Wacatac.B!ml`) and Kaspersky (`HEUR:Trojan.Win32.Sdum.gen`). Both are generic machine-learning and heuristic verdicts on unsigned, compressed installers, not evidence of malicious code: the application executable and the portable archive are not flagged, and the file matches the SHA256 published in the release notes.
+Some engines flag the installer from time to time, most often Microsoft (`Trojan:Win32/Wacatac.B!ml`) and Kaspersky (`HEUR:Trojan.Win32.Sdum.gen`).
+
+- Both are generic machine-learning and heuristic verdicts on unsigned, compressed installers, not evidence of malicious code.
+- The application executable and the portable archive are not flagged.
+- The file matches the SHA256 published in the release notes.
 
 If the browser cancels the download:
 

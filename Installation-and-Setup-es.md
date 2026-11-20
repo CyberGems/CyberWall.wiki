@@ -52,7 +52,11 @@ Para continuar:
 
 ### Falsos positivos de antivirus
 
-Algunos motores señalan el instalador de vez en cuando, sobre todo Microsoft (`Trojan:Win32/Wacatac.B!ml`) y Kaspersky (`HEUR:Trojan.Win32.Sdum.gen`). En ambos casos se trata de veredictos genéricos de aprendizaje automático y heurísticos sobre instaladores comprimidos sin firmar, no de pruebas de código malicioso: ni el ejecutable de la aplicación ni el archivo portable son señalados, y el archivo coincide con el SHA256 publicado en las notas de la versión.
+Algunos motores señalan el instalador de vez en cuando, sobre todo Microsoft (`Trojan:Win32/Wacatac.B!ml`) y Kaspersky (`HEUR:Trojan.Win32.Sdum.gen`).
+
+- En ambos casos se trata de veredictos genéricos de aprendizaje automático y heurísticos sobre instaladores comprimidos sin firmar, no de pruebas de código malicioso.
+- Ni el ejecutable de la aplicación ni el archivo portable son señalados.
+- El archivo coincide con el SHA256 publicado en las notas de la versión.
 
 Si el navegador cancela la descarga:
 

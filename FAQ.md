@@ -75,7 +75,11 @@ Check these causes:
 - **Rule removed**: if the rule was deleted, the next connection prompts again
 
 ### What happens if I don't respond to a prompt?
-By default, when the prompt timeout expires (default: 5 minutes), the prompt closes without saving a rule. The application stays blocked by the default-deny policy, appears as **Waiting for your decision** in the Notification Center, and prompts again after a 60-second cooldown on the next connection attempt. You can turn on **Auto-block unanswered prompts** (and adjust the timeout) in Settings if you want CyberWall to create a persistent block rule automatically on timeout.
+By default, when the prompt timeout expires (default: 5 minutes), the prompt closes without saving a rule.
+
+- The application stays blocked by the default-deny policy and appears as **Waiting for your decision** in the Notification Center.
+- It prompts again after a 60-second cooldown on the next connection attempt.
+- You can turn on **Auto-block unanswered prompts** (and adjust the timeout) in Settings if you want CyberWall to create a persistent block rule automatically on timeout.
 
 ### Can I disable prompts for specific apps?
 Yes. Answer the prompt with **Allow always**. No more prompts for that app.

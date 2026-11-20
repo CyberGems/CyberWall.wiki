@@ -75,7 +75,11 @@ Revisa estas causas:
 - **Regla eliminada**: si borraste la regla, la siguiente conexión vuelve a preguntar
 
 ### ¿Qué pasa si no respondo a un aviso?
-Por defecto, cuando vence el tiempo de espera (5 minutos), el aviso se cierra sin guardar una regla. La aplicación sigue bloqueada por la directiva de denegación por defecto, aparece como **Esperando tu decisión** en el Centro de notificaciones y vuelve a preguntar tras un intervalo de 60 segundos en el siguiente intento de conexión. Puedes activar **Bloquear automáticamente los avisos sin respuesta** (y ajustar el tiempo de espera) en Configuración si quieres que CyberWall cree una regla de bloqueo persistente automáticamente al vencer el plazo.
+Por defecto, cuando vence el tiempo de espera (5 minutos), el aviso se cierra sin guardar una regla.
+
+- La aplicación sigue bloqueada por la directiva de denegación por defecto y aparece como **Esperando tu decisión** en el Centro de notificaciones.
+- Vuelve a preguntar tras un intervalo de 60 segundos en el siguiente intento de conexión.
+- Puedes activar **Bloquear automáticamente los avisos sin respuesta** (y ajustar el tiempo de espera) en Configuración si quieres que CyberWall cree una regla de bloqueo persistente automáticamente al vencer el plazo.
 
 ### ¿Puedo desactivar los avisos para apps concretas?
 Sí. Responde al aviso con **Permitir siempre**. No volverás a ver avisos de esa app.
