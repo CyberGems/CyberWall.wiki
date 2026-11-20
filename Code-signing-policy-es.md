@@ -49,6 +49,10 @@ CyberWall no tiene telemetría, ni cuentas, ni analítica, ni informes de fallos
 
 Más allá de los metadatos habituales de una petición HTTP (IP de origen y el agente de usuario `CyberWall`), no se transmite ninguna información sobre ti o tu sistema, y el proyecto no recopila ni almacena ninguno de esos datos. Los paquetes de actualización se descargan de GitHub Releases solo cuando el usuario acepta la actualización.
 
+### Política de privacidad
+
+La declaración completa de la app, con la lista de conexiones automáticas y cómo desactivarlas, está en [PRIVACY.es.md](https://github.com/CyberGems/CyberWall/blob/master/PRIVACY.es.md). La declaración general de la suite está en [cybergems.org/es/privacy](https://cybergems.org/es/privacy).
+
 ## Verificación
 
 ```powershell
@@ -60,3 +64,4 @@ Una compilación firmada indica `Status: Valid`, un certificado de firmante emit
 ## Estado actual
 
 CyberWall ha solicitado su admisión en SignPath Foundation. Las versiones publicadas antes de la aprobación del proyecto no están firmadas y se basan en el SHA256 publicado en las notas de la versión; las advertencias de antivirus y de SmartScreen que esto provoca se documentan en [Instalación y configuración](Installation-and-Setup-es).
+

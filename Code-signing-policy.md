@@ -49,6 +49,10 @@ CyberWall has no telemetry, no accounts, no analytics and no crash reporting. It
 
 Beyond ordinary HTTP request metadata (source IP and the `CyberWall` user agent), no information about you or your system is transmitted, and the project does not collect or store any of it. Update packages are downloaded from GitHub Releases only when the user accepts an update.
 
+### Privacy policy
+
+The full per-app statement, including the list of automatic connections and how to disable them, is in [PRIVACY.md](https://github.com/CyberGems/CyberWall/blob/master/PRIVACY.md). The suite-wide statement is at [cybergems.org/privacy](https://cybergems.org/privacy).
+
 ## Verification
 
 ```powershell
@@ -60,3 +64,4 @@ A signed build reports `Status: Valid`, a signer certificate issued to SignPath 
 ## Current status
 
 CyberWall has applied to SignPath Foundation. Releases published before the project is approved are unsigned and rely on the SHA256 published in the release notes; the antivirus and SmartScreen warnings caused by that are documented in [Installation & Setup](Installation-and-Setup).
+
