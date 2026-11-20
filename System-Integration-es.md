@@ -80,7 +80,7 @@ Comportamiento del botón de cierre:
 | **Comprobación automática** | Buscar actualizaciones al iniciar (activado/desactivado) |
 
 ### Actualización manual
-1. Menú de la bandeja → Ayuda → **Buscar actualizaciones**, o menú `•••` de la barra de título → **Buscar actualizaciones...** (`Ctrl+Shift+U`)
+1. Menú de la bandeja → Ayuda → **Buscar actualizaciones**, o menú `•••` de la barra de título → **Buscar actualizaciones...** (`Alt+U`)
 2. O bien: usa la barra de actualización integrada en la pestaña **Acerca de** (`F1`)
 3. O bien: descarga el instalador más reciente desde Releases
 

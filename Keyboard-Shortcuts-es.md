@@ -28,15 +28,15 @@ Funcionan desde cualquier aplicación, incluso con CyberWall oculto en la bandej
 | **Ctrl+3** / **NumPad3** / **Ctrl+L** | Pestaña Registro de conexiones. |
 | **Ctrl+4** / **NumPad4** / **Ctrl+I** | Pestaña Estadísticas. |
 | **Ctrl+5** / **NumPad5** / **Ctrl+,** | Pestaña Configuración. |
-| **Ctrl+Mayús+U** | Buscar y aplicar una actualización. |
+| **Alt+U** | Buscar y aplicar una actualización. |
 | **Alt+N** | Notificaciones. |
-| **Ctrl+Mayús+W** | Mostrar u ocultar el widget flotante. |
+| **Alt+W** | Mostrar u ocultar el widget flotante. |
 | **Alt+M** | Menú Más. |
-| **Ctrl+Alt+Abajo** / **Ctrl+Alt+Arriba** | Minimizar / restaurar la ventana. |
-| **Alt+F4** | Cerrar la ventana. |
+| **Win+Abajo** / **Win+Arriba** | Minimizar / restaurar la ventana (gestos de Windows). |
+| **Alt+F4** | Cierra la app, incluso si la X está configurada para minimizar a la bandeja. |
 
 - Los dígitos del teclado numérico y los alias con letras son controladores reales, aunque la documentación antigua solo enumeraba **Ctrl+1** a **Ctrl+5**.
-- **Ctrl+Mayús+W** sigue alternando el widget mientras la ventana principal tiene el foco. Desde cualquier otra app, usa el atajo global **Alt+Mayús+F2**.
+- **Alt+W** sigue alternando el widget mientras la ventana principal tiene el foco. Desde cualquier otra app, usa el atajo global **Alt+Mayús+F2**.
 
 ## Monitor y reglas
 

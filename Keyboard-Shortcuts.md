@@ -28,15 +28,15 @@ These work from any application, even while CyberWall is hidden in the tray:
 | **Ctrl+3** / **NumPad3** / **Ctrl+L** | Connections Log tab. |
 | **Ctrl+4** / **NumPad4** / **Ctrl+I** | Statistics tab. |
 | **Ctrl+5** / **NumPad5** / **Ctrl+,** | Settings tab. |
-| **Ctrl+Shift+U** | Check for and apply an update. |
+| **Alt+U** | Check for and apply an update. |
 | **Alt+N** | Notifications. |
-| **Ctrl+Shift+W** | Toggle the floating widget. |
+| **Alt+W** | Toggle the floating widget. |
 | **Alt+M** | More menu. |
-| **Ctrl+Alt+Down** / **Ctrl+Alt+Up** | Minimize / restore the window. |
-| **Alt+F4** | Close the window. |
+| **Win+Down** / **Win+Up** | Minimize / restore the window (Windows gestures). |
+| **Alt+F4** | Close the app, even when the X is set to minimize to the tray. |
 
 - The number-pad digits and letter aliases are real handlers, even though older documentation listed only **Ctrl+1** to **Ctrl+5**.
-- **Ctrl+Shift+W** still toggles the widget while the main window has focus. From any other app, use the global **Alt+Shift+F2** shortcut.
+- **Alt+W** still toggles the widget while the main window has focus. From any other app, use the global **Alt+Shift+F2** shortcut.
 
 ## Monitor and rules
 

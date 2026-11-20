@@ -26,7 +26,7 @@ CyberWall incluye un widget ligero de escritorio que flota sobre las demás apli
 - **Modos compacto y expandido**: alterna entre una píldora mínima de velocidad y una vista ampliada con gráficos y totales de sesión.
 - **Siempre encima**: fija el widget sobre las demás ventanas para vigilar la actividad de red en segundo plano mientras trabajas o juegas.
 - **Acceso rápido**: usa el menú del widget para ir directamente al Monitor de tráfico completo o a la ventana principal.
-- **Activación**: ábrelo con el atajo global **Alt+Mayús+F2**, desde el botón **Alternar widget flotante de red** de la barra de título (`Ctrl+Shift+W`), desde el menú `•••` (Más opciones) de la barra de título en **«Widget de red...»**, o con el interruptor **Widget flotante** del menú de la bandeja del sistema.
+- **Activación**: ábrelo con el atajo global **Alt+Mayús+F2**, desde el botón **Alternar widget flotante de red** de la barra de título (`Alt+W`), desde el menú `•••` (Más opciones) de la barra de título en **«Widget de red...»**, o con el interruptor **Widget flotante** del menú de la bandeja del sistema.
 
 ### Selección de adaptador de red
 Cambia entre **Automático** (sigue todo el tráfico activo que no sea loopback) y un adaptador concreto desde **Monitor de tráfico**, la cabecera del **widget flotante de tráfico** o **Configuración → Adaptador de red**. El adaptador elegido se comparte y se conserva entre vistas, y al cambiarlo se reinician al instante las series del gráfico y la onda de la cabecera para que las velocidades reflejen la interfaz seleccionada sin picos obsoletos.

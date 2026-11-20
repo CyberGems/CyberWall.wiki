@@ -80,7 +80,7 @@ Close button behavior:
 | **Auto-check** | Check for updates on startup (on/off) |
 
 ### Manual Update
-1. Tray menu → Help → **Check for Updates**, or title bar `•••` menu → **Check for updates...** (`Ctrl+Shift+U`)
+1. Tray menu → Help → **Check for Updates**, or title bar `•••` menu → **Check for updates...** (`Alt+U`)
 2. Or: check the inline update bar inside the **About** tab (`F1`)
 3. Or: download the latest installer from releases
 
