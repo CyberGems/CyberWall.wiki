@@ -26,7 +26,7 @@ CyberWall includes a lightweight desktop companion widget that floats above othe
 - **Compact & Expanded modes**: Toggle between a minimal speed pill and an expanded view with charts and session totals.
 - **Always on Top**: Pin the widget above other windows so you can monitor background network activity while working or gaming.
 - **Quick access**: Use the widget menu to jump straight to the full Traffic Monitor or the main window.
-- **Activation**: Open from the title bar **Toggle floating network widget** button (`Ctrl+Shift+W`), the title bar `•••` (More options) menu under **"Network widget..."** (`Widget de red...`), or the **Floating widget** toggle in the system tray menu.
+- **Activation**: Open from the global **Alt+Shift+F2** shortcut, the title bar **Toggle floating network widget** button (`Ctrl+Shift+W`), the title bar `•••` (More options) menu under **"Network widget..."** (`Widget de red...`), or the **Floating widget** toggle in the system tray menu.
 
 ### Network Adapter Selection
 Switch between **Automatic** (tracks all active non-loopback traffic) and a specific network adapter directly from **Traffic Monitor**, the **Floating Traffic Widget** header, or **Settings → Network adapter**. Your chosen adapter is shared and persisted across views, and switching immediately resets live graph series and the header wave so speeds reflect the selected interface without stale spikes.

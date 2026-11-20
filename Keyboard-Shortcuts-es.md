@@ -36,6 +36,7 @@ Funcionan desde cualquier aplicación, incluso con CyberWall oculto en la bandej
 | **Alt+F4** | Cerrar la ventana. |
 
 - Los dígitos del teclado numérico y los alias con letras son controladores reales, aunque la documentación antigua solo enumeraba **Ctrl+1** a **Ctrl+5**.
+- **Ctrl+Mayús+W** sigue alternando el widget mientras la ventana principal tiene el foco. Desde cualquier otra app, usa el atajo global **Alt+Mayús+F2**.
 
 ## Monitor y reglas
 

@@ -36,6 +36,7 @@ These work from any application, even while CyberWall is hidden in the tray:
 | **Alt+F4** | Close the window. |
 
 - The number-pad digits and letter aliases are real handlers, even though older documentation listed only **Ctrl+1** to **Ctrl+5**.
+- **Ctrl+Shift+W** still toggles the widget while the main window has focus. From any other app, use the global **Alt+Shift+F2** shortcut.
 
 ## Monitor and rules
 
