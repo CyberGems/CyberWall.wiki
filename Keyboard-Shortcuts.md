@@ -2,7 +2,21 @@
 
 # Keyboard Shortcuts
 
-CyberWall's shortcuts are hard-coded: there are no global hotkeys and nothing to configure. They work while the main window has focus, except for the dialog and flyout keys described below. A single resolver handles the main-window combinations; see [Traffic Monitor and Statistics](Traffic-Monitor-Statistics) for the views they open.
+CyberWall has two application-wide shortcuts, both configurable in **Settings → System**, plus the fixed combinations that work while the main window has focus. A single resolver handles the main-window keys; see [Traffic Monitor and Statistics](Traffic-Monitor-Statistics) for the views they open.
+
+## Global shortcuts
+
+These work from any application, even while CyberWall is hidden in the tray:
+
+| Shortcut | Action |
+| --- | --- |
+| **Alt+Shift+W** | Show or hide the CyberWall window. |
+| **Alt+Shift+F2** | Show or hide the floating traffic widget. |
+
+- Click a field in **Settings → System** and press a combination to change it. **Restore shortcut** brings back the default and **Clear shortcut** disables it.
+- A combination already owned by another application is rejected: the previous one keeps working and the field explains why.
+- The tray row that shows or hides the window displays the shortcut currently in use.
+- Restoring a backup re-registers the shortcuts from the restored settings immediately, without restarting.
 
 ## Main window
 

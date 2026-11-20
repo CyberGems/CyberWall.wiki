@@ -2,7 +2,21 @@
 
 # Atajos de teclado
 
-Los atajos de CyberWall están codificados: no hay atajos globales ni nada que configurar. Funcionan mientras la ventana principal tiene el foco, salvo las teclas de diálogos y menús flotantes que se indican abajo. Un único controlador resuelve las combinaciones de la ventana principal; consulta [Tráfico y estadísticas](Traffic-Monitor-Statistics-es) para ver las vistas que abren.
+CyberWall tiene dos atajos de aplicación, ambos configurables en **Configuración → Sistema**, además de las combinaciones fijas que funcionan mientras la ventana principal tiene el foco. Un único controlador resuelve las teclas de la ventana principal; consulta [Tráfico y estadísticas](Traffic-Monitor-Statistics-es) para ver las vistas que abren.
+
+## Atajos globales
+
+Funcionan desde cualquier aplicación, incluso con CyberWall oculto en la bandeja:
+
+| Atajo | Acción |
+| --- | --- |
+| **Alt+Mayús+W** | Muestra u oculta la ventana de CyberWall. |
+| **Alt+Mayús+F2** | Muestra u oculta el widget flotante de tráfico. |
+
+- Haz clic en un campo de **Configuración → Sistema** y pulsa una combinación para cambiarla. **Restaurar atajo** recupera la predeterminada y **Limpiar atajo** la desactiva.
+- Una combinación que ya usa otra aplicación se rechaza: la anterior sigue funcionando y el campo explica por qué.
+- La fila de la bandeja que muestra u oculta la ventana indica el atajo en uso.
+- Al restaurar un respaldo, los atajos se vuelven a registrar al instante con los valores restaurados, sin reiniciar.
 
 ## Ventana principal
 

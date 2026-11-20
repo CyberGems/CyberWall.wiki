@@ -44,6 +44,8 @@ Interactive permission prompts are always shown and are never paused; the catego
 | **Start minimized** | Start hidden in the system tray; on by default |
 | **Send to tray on close** | The close button hides the window instead of exiting; on by default |
 | **Show CyberGems recommendations** | Show the CyberGems app catalog in the tray menu and About; on by default |
+| **Global shortcut** | Shows or hides the CyberWall window from any application; **Alt+Shift+W** by default. Click the field and press a combination, **Restore shortcut** returns the default and **Clear shortcut** disables it |
+| **Widget shortcut** | Shows or hides the floating traffic widget from any application; **Alt+Shift+F2** by default. Same field, restore and clear controls |
 | **Block unanswered prompts** | Off by default. On: an unanswered prompt saves a persistent block rule when time runs out. Off: the prompt closes without blocking and asks again on the next connection |
 | **Prompt timeout** | 30 seconds, 1, 2, 5 (default), 10, 15 or 30 minutes |
 | **Clear all rules** | Removes every program rule from the firewall list; a safety backup is recorded first |

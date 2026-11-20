@@ -44,6 +44,8 @@ Las solicitudes interactivas de permiso siempre se muestran y nunca se pausan; l
 | **Iniciar minimizado** | Arranca oculto en la bandeja del sistema; activado por defecto |
 | **Enviar a la bandeja al cerrar** | El botón de cierre oculta la ventana en lugar de salir; activado por defecto |
 | **Mostrar recomendaciones de CyberGems** | Muestra el catálogo de aplicaciones CyberGems en el menú de la bandeja y en Acerca de; activado por defecto |
+| **Atajo global** | Muestra u oculta la ventana de CyberWall desde cualquier aplicación; **Alt+Mayús+W** por defecto. Haz clic en el campo y pulsa una combinación; **Restaurar atajo** recupera la predeterminada y **Limpiar atajo** la desactiva |
+| **Atajo del widget** | Muestra u oculta el widget flotante de tráfico desde cualquier aplicación; **Alt+Mayús+F2** por defecto. Mismos controles de captura, restauración y limpieza |
 | **Bloquear avisos sin respuesta** | Desactivado por defecto. Activado: el aviso sin respuesta guarda una regla de bloqueo persistente al agotarse el tiempo. Desactivado: se cierra sin bloquear y vuelve a preguntar en la próxima conexión |
 | **Tiempo de espera del aviso** | 30 segundos, 1, 2, 5 (predeterminado), 10, 15 o 30 minutos |
 | **Limpiar todas las reglas** | Elimina todas las reglas de programas de la lista del cortafuegos; antes se guarda una copia de seguridad |
