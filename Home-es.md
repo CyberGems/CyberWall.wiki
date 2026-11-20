@@ -56,6 +56,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberWall.
 - [Instalación y configuración](Installation-and-Setup-es) — Instalación, compilación y servicio
 
 ### Referencia
+- [Atajos de teclado](Keyboard-Shortcuts-es): referencia completa de atajos
 - [Preguntas frecuentes](FAQ-es) — Preguntas habituales
 - [Historial de cambios](https://github.com/CyberGems/CyberWall/blob/master/CHANGELOG.md) — Versiones publicadas
 

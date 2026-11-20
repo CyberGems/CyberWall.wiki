@@ -22,6 +22,7 @@
 - [Instalación y configuración](Installation-and-Setup-es)
 
 **Referencia**
+- [Atajos de teclado](Keyboard-Shortcuts-es)
 - [Política de firma de código](Code-signing-policy-es)
 - [Preguntas frecuentes](FAQ-es)
 </details>
@@ -45,6 +46,7 @@
 - [Installation & Setup](Installation-and-Setup)
 
 **Reference**
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Code signing policy](Code-signing-policy)
 - [FAQ](FAQ)
 

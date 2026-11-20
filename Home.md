@@ -56,6 +56,7 @@ Here you can learn about the functions and detailed usage of CyberWall.
 - [Installation & Setup](Installation-and-Setup) — Install, build, service
 
 ### Reference
+- [Keyboard Shortcuts](Keyboard-Shortcuts): Complete shortcut reference
 - [FAQ](FAQ) — Frequently asked questions
 - [Changelog](https://github.com/CyberGems/CyberWall/blob/master/CHANGELOG.md) — Release history
 

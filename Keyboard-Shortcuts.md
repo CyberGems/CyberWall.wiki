@@ -1,0 +1,51 @@
+**English** · [Español](Keyboard-Shortcuts-es)
+
+# Keyboard Shortcuts
+
+CyberWall's shortcuts are hard-coded: there are no global hotkeys and nothing to configure. They work while the main window has focus, except for the dialog and flyout keys described below. A single resolver handles the main-window combinations; see [Traffic Monitor and Statistics](Traffic-Monitor-Statistics) for the views they open.
+
+## Main window
+
+| Shortcut | Action |
+| --- | --- |
+| **F1** | Toggle the About tab. |
+| **Ctrl+1** / **NumPad1** | Firewall tab. |
+| **Ctrl+2** / **NumPad2** / **Ctrl+H** | Traffic Monitor tab. |
+| **Ctrl+3** / **NumPad3** / **Ctrl+L** | Connections Log tab. |
+| **Ctrl+4** / **NumPad4** / **Ctrl+I** | Statistics tab. |
+| **Ctrl+5** / **NumPad5** / **Ctrl+,** | Settings tab. |
+| **Ctrl+Shift+U** | Check for and apply an update. |
+| **Alt+N** | Notifications. |
+| **Ctrl+Shift+W** | Toggle the floating widget. |
+| **Alt+M** | More menu. |
+| **Ctrl+Alt+Down** / **Ctrl+Alt+Up** | Minimize / restore the window. |
+| **Alt+F4** | Close the window. |
+
+- The number-pad digits and letter aliases are real handlers, even though older documentation listed only **Ctrl+1** to **Ctrl+5**.
+
+## Monitor and rules
+
+| Shortcut | Action |
+| --- | --- |
+| **Space** / **P** | Pause the Firewall or Traffic Monitor view. Ignored while typing in a text field. |
+| **Ctrl+F** | Open search. |
+| **F5** | Refresh rules. |
+| **Ctrl+C** | Copy the selected rule path. |
+| **Ctrl+Shift+C** | Copy the selected executable name. |
+| **Esc** | Leave the About tab, close a header search or clear the log search. |
+| **Home** / **End** | First / last rule row. Disabled while editing a rule. |
+| **Up** / **Down** | Move between the Allowed and Blocked grids. |
+| **Tab** / **Shift+Tab** | Move between grids and search boxes. |
+
+- In the rules grid, **Space** toggles the focused rule and advances to the next row.
+
+## Dialogs and flyouts
+
+| Shortcut | Action |
+| --- | --- |
+| **Enter** | Confirm or save in dialogs. |
+| **Esc** | Cancel or close dialogs and popups. |
+| **F5** | Refresh the Statistics dialog. |
+| **Left** / **Right** | Open or close tray flyouts. |
+
+- Text fields keep the standard Windows editing shortcuts (**Ctrl+Z**, **Ctrl+Y**, **Ctrl+X**, **Ctrl+C**, **Ctrl+V**, **Ctrl+A** and **Delete**).
