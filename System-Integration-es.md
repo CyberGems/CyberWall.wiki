@@ -68,21 +68,24 @@ Comportamiento del botón de cierre:
 ## Actualización automática
 
 ### Cómo funciona
-1. CyberWall consulta GitHub Releases al iniciar
-2. Cuando hay una actualización, aparece un aviso emergente
-3. Se descarga con un indicador de progreso
-4. El instalador descargado se verifica contra el SHA256 publicado
-5. El instalador solo se ejecuta si la suma coincide; en caso contrario se descarta
+
+El aviso flotante muestra un adelanto de las notas de la versión en cada paso.
+
+1. Elige **Ver en GitHub**, **Omitir versión**, **Más tarde** o **Actualizar ahora**. Si omites una versión, se ocultan sus avisos automáticos. Puedes volver a encontrarla con una búsqueda manual.
+2. Al elegir **Actualizar ahora**, el aviso muestra el progreso de la descarga. Puedes continuar en segundo plano o cancelar. CyberWall verifica el paquete con la suma SHA-256 publicada.
+3. Una vez verificado el paquete, elige **Más tarde** o **Reiniciar para actualizar**. Si CyberWall ofrece un paquete ZIP, elige **Abrir carpeta de descarga** para instalarlo manualmente.
 
 ### Ajustes de actualización
+
 | Ajuste | Descripción |
 |---|---|
-| **Comprobación automática** | Buscar actualizaciones al iniciar (activado/desactivado) |
+| **Configuración → Avisos de actualización** | Consulta GitHub Releases al iniciar. Las descargas comienzan al elegir **Actualizar ahora**. |
 
 ### Actualización manual
-1. Menú de la bandeja → Ayuda → **Buscar actualizaciones**, o menú `•••` de la barra de título → **Buscar actualizaciones...** (`Alt+U`)
-2. O bien: usa la barra de actualización integrada en la pestaña **Acerca de** (`F1`)
-3. O bien: descarga el instalador más reciente desde Releases
+
+- Usa el menú de la bandeja → **Ayuda → Buscar actualizaciones**, el menú `•••` de la barra de título o `Alt+U`.
+- Abre **Acerca de** (`F1`) y elige **Comprobar ahora** para ver el resultado. Si hay una versión nueva, se abre su aviso flotante.
+- Vuelve al aviso desde el botón **Actualizar** de la barra de título o **Ver actualización** en el centro de notificaciones.
 
 ---
 

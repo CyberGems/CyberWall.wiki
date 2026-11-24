@@ -68,21 +68,24 @@ Close button behavior:
 ## Auto-Update
 
 ### How It Works
-1. CyberWall checks GitHub Releases on startup
-2. When an update is available, a toast appears
-3. Download with progress indicator
-4. The downloaded installer is verified against the published SHA256
-5. The installer launches only when the checksum matches; otherwise it is discarded
+
+The floating update notice keeps a preview of the release notes visible at each step.
+
+1. Choose **View on GitHub**, **Skip version**, **Later**, or **Update now**. Skipping hides automatic reminders for that version. You can still find it by checking manually.
+2. After you choose **Update now**, the notice shows download progress. You can move the download to the background or cancel it. CyberWall verifies the package against the published SHA-256 checksum.
+3. Once the package has been verified, choose **Later** or **Restart to update**. If CyberWall offers a ZIP package, choose **Open download folder** to install it manually.
 
 ### Update Settings
+
 | Setting | Description |
 |---|---|
-| **Auto-check** | Check for updates on startup (on/off) |
+| **Settings → Update notifications** | Checks GitHub Releases at startup. Downloads start when you choose **Update now**. |
 
 ### Manual Update
-1. Tray menu → Help → **Check for Updates**, or title bar `•••` menu → **Check for updates...** (`Alt+U`)
-2. Or: check the inline update bar inside the **About** tab (`F1`)
-3. Or: download the latest installer from releases
+
+- Use the tray menu → **Help → Check for updates**, the title bar `•••` menu, or `Alt+U`.
+- Open **About** (`F1`) and choose **Check Now** to see the result. When a release is available, its floating notice opens.
+- Reopen the notice from the title bar’s **Update** button or **View update** in the Notification Center.
 
 ---
 

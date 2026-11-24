@@ -50,7 +50,7 @@ Interactive permission prompts are always shown and are never paused; the catego
 | **Prompt timeout** | 30 seconds, 1, 2, 5 (default), 10, 15 or 30 minutes |
 | **Clear all rules** | Removes every program rule from the firewall list; a safety backup is recorded first |
 
-The firewall master switch lives in the main window. Automatic update checks are configured in **About**, not in Settings.
+The firewall master switch lives in the main window. Use **Update notifications** in Settings to control startup checks. Use **About** to check for updates manually and see the result.
 
 ---
 

@@ -50,7 +50,7 @@ Las solicitudes interactivas de permiso siempre se muestran y nunca se pausan; l
 | **Tiempo de espera del aviso** | 30 segundos, 1, 2, 5 (predeterminado), 10, 15 o 30 minutos |
 | **Limpiar todas las reglas** | Elimina todas las reglas de programas de la lista del cortafuegos; antes se guarda una copia de seguridad |
 
-El interruptor general del cortafuegos está en la ventana principal. La comprobación automática de actualizaciones se configura en **Acerca de**, no en Configuración.
+El interruptor general del cortafuegos está en la ventana principal. Usa **Avisos de actualización** en Configuración para controlar la búsqueda al iniciar. Usa **Acerca de** para buscar actualizaciones manualmente y ver el resultado.
 
 ---
 
