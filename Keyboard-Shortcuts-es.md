@@ -33,7 +33,7 @@ Funcionan desde cualquier aplicación, incluso con CyberWall oculto en la bandej
 | **Alt+W** | Mostrar u ocultar el widget flotante. |
 | **Alt+M** | Menú Más. |
 | **Win+Abajo** / **Win+Arriba** | Minimizar / restaurar la ventana (gestos de Windows). |
-| **Alt+F4** | Cierra la app, incluso si la X está configurada para minimizar a la bandeja. |
+| **Alt+F4** | Misma acción que la X: oculta a la bandeja si **Enviar a la bandeja al cerrar** está activo; si no, cierra la app. Usa **Salir** en el menú de la bandeja para cerrarla por completo. |
 
 - Los dígitos del teclado numérico y los alias con letras son controladores reales, aunque la documentación antigua solo enumeraba **Ctrl+1** a **Ctrl+5**.
 - **Alt+W** sigue alternando el widget mientras la ventana principal tiene el foco. Desde cualquier otra app, usa el atajo global **Alt+Mayús+F2**.

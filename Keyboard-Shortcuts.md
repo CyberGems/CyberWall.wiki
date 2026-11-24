@@ -33,7 +33,7 @@ These work from any application, even while CyberWall is hidden in the tray:
 | **Alt+W** | Toggle the floating widget. |
 | **Alt+M** | More menu. |
 | **Win+Down** / **Win+Up** | Minimize / restore the window (Windows gestures). |
-| **Alt+F4** | Close the app, even when the X is set to minimize to the tray. |
+| **Alt+F4** | Same action as the X: hides to the tray when **Send to tray on close** is on, otherwise closes the app. Use **Exit** in the tray menu to close it completely. |
 
 - The number-pad digits and letter aliases are real handlers, even though older documentation listed only **Ctrl+1** to **Ctrl+5**.
 - **Alt+W** still toggles the widget while the main window has focus. From any other app, use the global **Alt+Shift+F2** shortcut.
