@@ -4,6 +4,8 @@
 
 CyberWall tiene dos atajos de aplicación, ambos configurables en **Configuración → Sistema**, además de las combinaciones fijas que funcionan mientras la ventana principal tiene el foco. Un único controlador resuelve las teclas de la ventana principal; consulta [Tráfico y estadísticas](Traffic-Monitor-Statistics-es) para ver las vistas que abren.
 
+**Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos globales que funcionan desde cualquier aplicación, salvo las que Windows usa desde siempre para esa acción: dentro de la ventana, **Ctrl+Mayús+C** copia la selección como texto, la misma costumbre que copiar una ruta de archivo.
+
 ## Atajos globales
 
 Funcionan desde cualquier aplicación, incluso con CyberWall oculto en la bandeja:

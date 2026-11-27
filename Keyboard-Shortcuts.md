@@ -4,6 +4,8 @@
 
 CyberWall has two application-wide shortcuts, both configurable in **Settings → System**, plus the fixed combinations that work while the main window has focus. A single resolver handles the main-window keys; see [Traffic Monitor and Statistics](Traffic-Monitor-Statistics) for the views they open.
 
+**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for the global hotkeys that work from any app, apart from the ones Windows has always used for that action: inside the window, **Ctrl+Shift+C** copies the selection as text, the same habit as copying a file path.
+
 ## Global shortcuts
 
 These work from any application, even while CyberWall is hidden in the tray:
