@@ -7,6 +7,7 @@
 
 **Primeros pasos**
 - [¿Cómo se usa CyberWall?](How-Do-You-Use-es)
+- [Idiomas y localización](Languages-and-Localization-es)
 
 **Funciones principales**
 - [Motor del cortafuegos](Firewall-Engine-es)
@@ -31,6 +32,7 @@
 
 **Getting Started**
 - [How Do You Use CyberWall?](How-Do-You-Use)
+- [Languages and localization](Languages-and-Localization)
 
 **Core Features**
 - [Firewall Engine](Firewall-Engine)
