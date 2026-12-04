@@ -23,9 +23,10 @@ This guide covers installing CyberWall, building from source, and running as a W
 ### Installer (Recommended)
 1. Download the latest installer from [Releases](https://github.com/CyberGems/CyberWall/releases/latest)
 2. Run the `.exe` installer (requires Administrator)
-3. Follow the setup wizard
-4. Choose shortcuts and auto-start options
-5. Launch CyberWall
+3. Pick the installer language on the first page (English, Spanish, German, French, Italian or Portuguese)
+4. Follow the setup wizard
+5. Choose shortcuts and auto-start options
+6. Launch CyberWall
 
 ### Portable ZIP
 1. Download the portable ZIP from releases
@@ -34,6 +35,7 @@ This guide covers installing CyberWall, building from source, and running as a W
 
 ### What the Installer Does
 - Installs the application
+- Asks for the installer language on every run and applies it to the wizard only; CyberWall keeps its own language setting and follows the Windows display language on first run
 - Creates Start Menu shortcuts
 - Creates Desktop shortcut (optional)
 - Adds auto-start entry via Task Scheduler (optional)

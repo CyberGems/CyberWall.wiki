@@ -12,7 +12,7 @@ Firewall modes (**Ask**, **Block all**, **Killswitch**) are switched from the ma
 
 | Setting | Description |
 |---|---|
-| **Interface Language** | Español (Spanish) or English, applied to windows, notifications, menus and metrics |
+| **Interface Language** | English, Español, Deutsch, Français, Italiano or Português (Brasil), applied to windows, notifications, menus and metrics without restarting; first run follows the Windows display language |
 | **Application Theme** | **CyberWall** (default), **Gray** or **Light** theme cards; applied instantly without restarting |
 
 ---

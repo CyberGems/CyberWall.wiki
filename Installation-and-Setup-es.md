@@ -23,9 +23,10 @@ Esta guía explica cómo instalar CyberWall, compilarlo desde el código fuente 
 ### Instalador (recomendado)
 1. Descarga el instalador más reciente desde [Releases](https://github.com/CyberGems/CyberWall/releases/latest)
 2. Ejecuta el instalador `.exe` (requiere Administrador)
-3. Sigue el asistente de instalación
-4. Elige los accesos directos y las opciones de inicio automático
-5. Inicia CyberWall
+3. Elige el idioma del instalador en la primera página (inglés, español, alemán, francés, italiano o portugués)
+4. Sigue el asistente de instalación
+5. Elige los accesos directos y las opciones de inicio automático
+6. Inicia CyberWall
 
 ### ZIP portable
 1. Descarga el ZIP portable desde Releases
@@ -34,6 +35,7 @@ Esta guía explica cómo instalar CyberWall, compilarlo desde el código fuente 
 
 ### Qué hace el instalador
 - Instala la aplicación
+- Pregunta el idioma del instalador en cada ejecución y lo aplica solo al asistente; CyberWall conserva su propio ajuste de idioma y sigue el idioma de presentación de Windows en el primer arranque
 - Crea accesos directos en el menú Inicio
 - Crea un acceso directo en el escritorio (opcional)
 - Añade una entrada de inicio automático mediante el Programador de tareas (opcional)

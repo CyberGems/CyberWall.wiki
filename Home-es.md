@@ -26,7 +26,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberWall.
 | **Supervisión de conexiones** | Registro de eventos en tiempo real y velocidad de red |
 | **Reglas inteligentes** | Resolución automática de ejecutables auxiliares |
 | **Notificaciones** | Avisos emergentes estilo GlassWire |
-| **Bilingüe** | Interfaz en inglés y español |
+| **Seis idiomas** | Interfaz en inglés, español, alemán, francés, italiano y portugués (Brasil) |
 
 ---
 

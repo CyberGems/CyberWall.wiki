@@ -12,7 +12,7 @@ Los modos del cortafuegos (**Preguntar**, **Bloquear todo**, **Killswitch**) se 
 
 | Ajuste | Descripción |
 |---|---|
-| **Idioma de la interfaz** | Español (Spanish) o English, aplicado a ventanas, notificaciones, menús y métricas |
+| **Idioma de la interfaz** | English, Español, Deutsch, Français, Italiano o Português (Brasil), aplicado a ventanas, notificaciones, menús y métricas sin reiniciar; el primer arranque sigue el idioma de presentación de Windows |
 | **Tema de la aplicación** | Tarjetas de tema **CyberWall** (predeterminado), **Gris** o **Claro**; se aplica al instante sin reiniciar |
 
 ---

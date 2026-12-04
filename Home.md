@@ -26,7 +26,7 @@ Here you can learn about the functions and detailed usage of CyberWall.
 | **Connection Monitoring** | Real-time event log and network speed |
 | **Smart Rules** | Auto-resolve companion executables |
 | **Notifications** | GlassWire-style toast alerts |
-| **Bilingual** | English and Spanish UI |
+| **Six Languages** | English, Spanish, German, French, Italian and Portuguese (Brazil) UI |
 
 ---
 
