@@ -2,7 +2,7 @@
 
 # Settings
 
-CyberWall's preferences live in the **Settings** tab of the main window, grouped into four blocks: **General & Appearance**, **Location & Alerts**, **System**, and **Backups**. Changes apply and save immediately.
+CyberWall's preferences live in the **Settings** tab of the main window, grouped into six sections: **General & Appearance**, **Location & Alerts**, **System**, **Firewall rules**, **Backups** and **Reset preferences**. Changes apply and save immediately.
 
 Firewall modes (**Ask**, **Block all**, **Killswitch**) are switched from the main window toolbar, not from Settings.
 
@@ -32,25 +32,56 @@ Firewall modes (**Ask**, **Block all**, **Killswitch**) are switched from the ma
 | **Automatic block timeout** | Toast when an unanswered connection is auto-blocked; on by default and only relevant while auto-block is enabled |
 | **Network adapter** | Automatic primary-adapter detection or a pinned adapter for the live graphs and telemetry |
 
-Interactive permission prompts are always shown and are never paused; the category switches only control the regular floating toasts, which are also listed in the Notifications panel.
+Interactive permission prompts are always shown and are never paused. The category switches only control the regular floating toasts, which are also listed in the Notifications panel.
 
 ---
 
 ## System
 
+The card is split into four groups.
+
+### Startup and closing
+
 | Setting | Description |
 |---|---|
 | **Run at startup** | Launch CyberWall when you sign in to Windows; on by default |
-| **Start minimized** | Start hidden in the system tray; on by default |
+| **Start minimized** | Start hidden in the system tray; on by default. It only applies to the Windows sign-in launch, so opening CyberWall by hand always shows the window |
 | **Send to tray on close** | The close button hides the window instead of exiting; on by default |
+
+### Updates and content
+
+| Setting | Description |
+|---|---|
+| **Update notifications** | Check for updates when CyberWall starts and show a notice when one is available; on by default |
 | **Show CyberGems recommendations** | Show the CyberGems app catalog in the tray menu and About; on by default |
-| **Global shortcut** | Shows or hides the CyberWall window from any application; **Alt+Shift+W** by default. Click the field and press a combination, **Restore shortcut** returns the default and **Clear shortcut** disables it |
-| **Widget shortcut** | Shows or hides the floating traffic widget from any application; **Alt+Shift+F2** by default. Same field, restore and clear controls |
+
+### Prompts and security
+
+| Setting | Description |
+|---|---|
 | **Block unanswered prompts** | Off by default. On: an unanswered prompt saves a persistent block rule when time runs out. Off: the prompt closes without blocking and asks again on the next connection |
 | **Prompt timeout** | 30 seconds, 1, 2, 5 (default), 10, 15 or 30 minutes |
-| **Clear all rules** | Removes every program rule from the firewall list; a safety backup is recorded first |
 
-The firewall master switch lives in the main window. Use **Update notifications** in Settings to control startup checks. Use **About** to check for updates manually and see the result.
+### Shortcuts
+
+| Setting | Description |
+|---|---|
+| **Global shortcut** | Shows or hides the CyberWall window from any application; **Alt+Shift+W** by default. Click the field and press a combination, **Restore shortcut** returns the default and **Clear shortcut** disables it |
+| **Widget shortcut** | Shows or hides the floating traffic widget from any application; **Alt+Shift+F2** by default. Same field, restore and clear controls |
+
+A shortcut that another application already owns is refused, and the field says so. Both fields cannot hold the same combination: the second one is reported instead of silently staying dead. Space, Tab, Insert and Escape are rejected because Windows reserves them.
+
+The firewall master switch lives in the main window. Use **About** to check for updates manually and see the result.
+
+---
+
+## Firewall rules
+
+| Setting | Description |
+|---|---|
+| **Clear all rules** | Removes every program rule from the firewall list; a safety backup is recorded first. The button reads **Clear rules** |
+
+The button uses the destructive style and asks for confirmation. It is not part of **Restore defaults**.
 
 ---
 
@@ -66,3 +97,25 @@ The firewall master switch lives in the main window. Use **Update notifications*
 | **Restore…** | Restores a chosen copy |
 
 Automatic snapshots, retention and selective restore are documented in [Backup](Backup).
+
+---
+
+## Reset preferences
+
+**Restore defaults** returns the preferences to the values a fresh install ships with, after a confirmation dialog. The theme and accent tint, notification placement and sound, both shortcuts, the backup settings, the startup and closing switches and the prompt auto-block are reset.
+
+The change is live: the theme, the shortcuts and the sign-in task are reapplied without restarting.
+
+These are deliberately left alone, because they identify the user, describe firewall safety or belong to the running session:
+
+- The interface language
+- The firewall master switch and the firewall mode
+- The program rules and their firewall state
+- The first-run onboarding state
+- The position and size of the main window and of the floating widget
+- The pinned network adapter
+- The last backup markers and the search history
+
+Four preferences visible in Settings also keep their current value, so the action stays inside the list above: **Update notifications**, the notification sort order, whether the allowed and blocked rule lists are expanded, and the floating widget display switches (always on top, compact mode, graph and session). Set those by hand if you want them back at their defaults.
+
+The reset never deletes firewall rules. To remove them, use **Clear rules** in [Firewall rules](#firewall-rules), which records a safety backup first.

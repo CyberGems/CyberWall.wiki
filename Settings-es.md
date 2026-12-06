@@ -2,13 +2,13 @@
 
 # Configuración
 
-Las preferencias de CyberWall viven en la pestaña **Configuración** de la ventana principal, agrupadas en cuatro bloques: **General y Apariencia**, **Ubicación y Alertas**, **Sistema** y **Respaldos**. Los cambios se aplican y se guardan de inmediato.
+Las preferencias de CyberWall viven en la pestaña **Configuración** de la ventana principal, agrupadas en seis secciones: **General y apariencia**, **Ubicación y alertas**, **Sistema**, **Reglas del firewall**, **Respaldos** y **Restablecer preferencias**. Los cambios se aplican y se guardan de inmediato.
 
 Los modos del cortafuegos (**Preguntar**, **Bloquear todo**, **Killswitch**) se cambian desde la barra de herramientas de la ventana principal, no desde Configuración.
 
 ---
 
-## General y Apariencia
+## General y apariencia
 
 | Ajuste | Descripción |
 |---|---|
@@ -17,7 +17,7 @@ Los modos del cortafuegos (**Preguntar**, **Bloquear todo**, **Killswitch**) se 
 
 ---
 
-## Ubicación y Alertas
+## Ubicación y alertas
 
 | Ajuste | Descripción |
 |---|---|
@@ -32,25 +32,56 @@ Los modos del cortafuegos (**Preguntar**, **Bloquear todo**, **Killswitch**) se 
 | **Bloqueo automático por tiempo** | Aviso cuando se bloquea automáticamente una conexión sin responder; activado por defecto y solo relevante con el bloqueo automático activo |
 | **Adaptador de red** | Detección automática del adaptador principal o un adaptador fijado para los gráficos de velocidad y la telemetría |
 
-Las solicitudes interactivas de permiso siempre se muestran y nunca se pausan; los interruptores de categoría solo controlan los avisos flotantes regulares, que también aparecen en el panel de Notificaciones.
+Las solicitudes interactivas de permiso siempre se muestran y nunca se pausan. Los interruptores de categoría solo controlan los avisos flotantes regulares, que también aparecen en el panel de Notificaciones.
 
 ---
 
 ## Sistema
 
+La tarjeta se divide en cuatro grupos.
+
+### Arranque y cierre
+
 | Ajuste | Descripción |
 |---|---|
 | **Ejecutar al iniciar Windows** | Inicia CyberWall al iniciar sesión en Windows; activado por defecto |
-| **Iniciar minimizado** | Arranca oculto en la bandeja del sistema; activado por defecto |
+| **Iniciar minimizado** | Arranca oculto en la bandeja del sistema; activado por defecto. Solo afecta al arranque con Windows, así que abrir CyberWall a mano siempre muestra la ventana |
 | **Enviar a la bandeja al cerrar** | El botón de cierre oculta la ventana en lugar de salir; activado por defecto |
+
+### Actualizaciones y contenido
+
+| Ajuste | Descripción |
+|---|---|
+| **Avisos de actualización** | Busca actualizaciones al iniciar CyberWall y muestra un aviso cuando hay una disponible; activado por defecto |
 | **Mostrar recomendaciones de CyberGems** | Muestra el catálogo de aplicaciones CyberGems en el menú de la bandeja y en Acerca de; activado por defecto |
-| **Atajo global** | Muestra u oculta la ventana de CyberWall desde cualquier aplicación; **Alt+Mayús+W** por defecto. Haz clic en el campo y pulsa una combinación; **Restaurar atajo** recupera la predeterminada y **Limpiar atajo** la desactiva |
-| **Atajo del widget** | Muestra u oculta el widget flotante de tráfico desde cualquier aplicación; **Alt+Mayús+F2** por defecto. Mismos controles de captura, restauración y limpieza |
+
+### Avisos y seguridad
+
+| Ajuste | Descripción |
+|---|---|
 | **Bloquear avisos sin respuesta** | Desactivado por defecto. Activado: el aviso sin respuesta guarda una regla de bloqueo persistente al agotarse el tiempo. Desactivado: se cierra sin bloquear y vuelve a preguntar en la próxima conexión |
 | **Tiempo de espera del aviso** | 30 segundos, 1, 2, 5 (predeterminado), 10, 15 o 30 minutos |
-| **Limpiar todas las reglas** | Elimina todas las reglas de programas de la lista del cortafuegos; antes se guarda una copia de seguridad |
 
-El interruptor general del cortafuegos está en la ventana principal. Usa **Avisos de actualización** en Configuración para controlar la búsqueda al iniciar. Usa **Acerca de** para buscar actualizaciones manualmente y ver el resultado.
+### Atajos
+
+| Ajuste | Descripción |
+|---|---|
+| **Atajo global** | Muestra u oculta la ventana de CyberWall desde cualquier aplicación; **Alt+Mayús+W** por defecto. Haz clic en el campo y pulsa una combinación; **Restaurar atajo** recupera la predeterminada y **Limpiar atajo** la desactiva |
+| **Atajo del widget** | Muestra u oculta el widget flotante de tráfico desde cualquier aplicación; **Alt+Mayús+F2** por defecto. Mismos controles de captura, restauración y limpieza |
+
+Un atajo que ya pertenece a otra aplicación se rechaza y el campo lo indica. Los dos campos no pueden tener la misma combinación: se avisa en el segundo en lugar de dejarlo muerto en silencio. Espacio, Tabulador, Insertar y Escape se rechazan porque Windows los reserva.
+
+El interruptor general del cortafuegos está en la ventana principal. Usa **Acerca de** para buscar actualizaciones manualmente y ver el resultado.
+
+---
+
+## Reglas del firewall
+
+| Ajuste | Descripción |
+|---|---|
+| **Limpiar todas las reglas** | Elimina todas las reglas de programas de la lista del cortafuegos; antes se guarda una copia de seguridad. El botón dice **Limpiar reglas** |
+
+El botón usa el estilo destructivo y pide confirmación. No forma parte de **Restablecer valores por defecto**.
 
 ---
 
@@ -66,3 +97,25 @@ El interruptor general del cortafuegos está en la ventana principal. Usa **Avis
 | **Restaurar…** | Restaura una copia elegida |
 
 Las instantáneas automáticas, la retención y la restauración selectiva están documentadas en [Copias de seguridad](Backup-es).
+
+---
+
+## Restablecer preferencias
+
+**Restablecer** devuelve las preferencias a los valores con los que viene una instalación nueva, tras un diálogo de confirmación. Se restablecen el tema y el tinte de acento, la posición y el sonido de las notificaciones, ambos atajos, los ajustes de respaldo, los interruptores de arranque y cierre, y el bloqueo automático de avisos.
+
+El cambio es inmediato: el tema, los atajos y la tarea de inicio de sesión se reaplican sin reiniciar.
+
+Estos valores se dejan intactos a propósito, porque identifican al usuario, describen la seguridad del cortafuegos o pertenecen a la sesión en curso:
+
+- El idioma de la interfaz
+- El interruptor general y el modo del cortafuegos
+- Las reglas de programas y su estado en el cortafuegos
+- El estado del asistente de primer arranque
+- La posición y el tamaño de la ventana principal y del widget flotante
+- El adaptador de red fijado
+- Los marcadores del último respaldo y el historial de búsquedas
+
+Cuatro preferencias visibles en Configuración también conservan su valor actual, para que la acción se quede dentro de la lista anterior: **Avisos de actualización**, el orden de las notificaciones, si las listas de reglas permitidas y bloqueadas están desplegadas, y los interruptores de visualización del widget flotante (siempre visible, modo compacto, gráfica y sesión). Cámbialas a mano si quieres volver a sus valores por defecto.
+
+El restablecimiento nunca borra reglas del cortafuegos. Para eliminarlas, usa **Limpiar reglas** en [Reglas del firewall](#reglas-del-firewall), que antes guarda una copia de seguridad.
