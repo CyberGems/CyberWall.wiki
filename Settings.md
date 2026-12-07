@@ -30,7 +30,7 @@ Firewall modes (**Ask**, **Block all**, **Killswitch**) are switched from the ma
 | **Internet disconnects and restores** | Toast when connectivity drops or returns; on by default |
 | **Protection state changes** | Toast when protection is turned on or off; on by default |
 | **Automatic block timeout** | Toast when an unanswered connection is auto-blocked; on by default and only relevant while auto-block is enabled |
-| **Network adapter** | Automatic primary-adapter detection or a pinned adapter for the live graphs and telemetry |
+| **Network adapter** | Automatic primary-adapter detection or a pinned adapter for the live traffic graphs |
 
 Interactive permission prompts are always shown and are never paused. The category switches only control the regular floating toasts, which are also listed in the Notifications panel.
 

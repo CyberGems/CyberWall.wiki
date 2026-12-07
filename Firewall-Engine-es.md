@@ -83,7 +83,7 @@ La restauración se aplica en un orden fijo y después se verifica:
 
 | Paso | Qué ocurre |
 |---|---|
-| 1 | `netsh advfirewall reset` se ejecuta primero, porque es el único paso que reinicia todos los perfiles a la vez |
+| 1 | `netsh advfirewall set allprofiles firewallpolicy blockinbound,allowoutbound` se ejecuta primero, porque devuelve el acceso saliente a todos los perfiles a la vez |
 | 2 | Sobre ese reinicio se aplica la acción entrante capturada al activar la protección |
 | 3 | La directiva efectiva se vuelve a leer mediante la API del cortafuegos, nunca analizando la salida localizada de `netsh` |
 | 4 | Si algún perfil sigue bloqueando el tráfico saliente, se repiten una vez el reinicio y las acciones capturadas |

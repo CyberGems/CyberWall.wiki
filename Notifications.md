@@ -33,10 +33,12 @@ Open **Notifications** from the main window title bar (`Alt+N`) or tray menu to 
 
 ### Timed Alert Pauses
 Need temporary quiet without changing notification preferences? Pause floating toast alerts from the system tray menu (**Pause floating alerts**):
-- **15 minutes**
-- **1 hour**
-- **Until restart**
-- **Resume** immediately from the tray menu or the status banner inside Settings → Notifications
+- For 1 hour
+- For 6 hours
+- For 12 hours
+- For 24 hours (marked Suggested)
+- Until I turn them back on
+- Resume immediately from the tray menu or the status banner inside Settings → Notifications
 
 ### Notification Settings
 | Setting | Description |

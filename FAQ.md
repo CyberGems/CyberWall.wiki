@@ -12,7 +12,7 @@ General questions about CyberWall features, configuration, and troubleshooting.
 CyberWall is a per-application firewall for Windows built on the Windows Filtering Platform (WFP) and the Windows Firewall. It uses a default-deny architecture that intercepts unknown network connections and prompts you to block them, allow them once, or allow them always.
 
 ### Is CyberWall free?
-Yes. CyberWall is completely free and open source under the GPLv3 license. You can help keep it free [here](https://github.com/CyberGems/CyberWall#%EF%B8%8F-donate).
+Yes. CyberWall is completely free and open source under the `GPL-3.0-only` license. You can help keep it free [here](https://github.com/CyberGems/CyberWall#%EF%B8%8F-donate).
 
 ### Why does CyberWall need Administrator privileges?
 Applying the firewall rules and reading the kernel drop events both require elevated privileges.

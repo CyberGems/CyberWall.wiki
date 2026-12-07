@@ -33,10 +33,12 @@ Abre **Notificaciones** desde la barra de título de la ventana principal (`Alt+
 
 ### Pausas temporales de avisos
 ¿Necesitas tranquilidad temporal sin cambiar tus preferencias de notificaciones? Pausa los avisos flotantes desde el menú de la bandeja del sistema (**Pausar avisos flotantes**):
-- **15 minutos**
-- **1 hora**
-- **Hasta el reinicio**
-- **Reanudar** inmediatamente desde el menú de la bandeja o desde la bandera de estado en Configuración → Notificaciones
+- Por 1 hora
+- Por 6 horas
+- Por 12 horas
+- Por 24 horas (marcado como Sugerido)
+- Hasta que los reactive
+- Reanudar al instante desde el menú de la bandeja o desde la bandera de estado en Configuración → Notificaciones
 
 ### Ajustes de notificaciones
 | Ajuste | Descripción |

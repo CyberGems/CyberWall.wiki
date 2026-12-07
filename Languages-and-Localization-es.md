@@ -4,7 +4,7 @@
 
 CyberWall puede mostrar su interfaz en varios idiomas. Esta página explica la meta de idiomas, cómo cambiarlos y qué cubren las traducciones.
 
-La meta de la suite es inglés, español, alemán, francés, italiano y portugués (Brasil). El inglés es la referencia y la reserva. Todas las apps con catálogo de idiomas incluyen los seis.
+La meta de la suite es inglés, español, alemán, francés, italiano y portugués (Brasil). El inglés es la referencia y la reserva. Todas las apps con catálogo de idiomas incluyen los seis. Alemán, francés, italiano y portugués de Brasil aún no tienen revisor nativo registrado, así que su redacción no está verificada por un hablante.
 
 ---
 
@@ -12,7 +12,7 @@ La meta de la suite es inglés, español, alemán, francés, italiano y portugu�
 
 1. Abre **Ajustes** en CyberWall.
 2. Selecciona **Idioma de la interfaz** y elige el idioma que quieras.
-3. Aplica el cambio. Si la app pide reiniciarse, acéptalo.
+3. Aplica el cambio. Las ventanas, diálogos y avisos abiertos se actualizan sin reiniciar.
 
 El idioma elegido se guarda en la configuración de la app y sigue activo después de cerrarla.
 
@@ -24,7 +24,7 @@ El idioma elegido se guarda en la configuración de la app y sigue activo despu�
 - Entradas del menú de bandeja y textos del instalador cuando ofrece selector de idioma.
 - Etiquetas de atajos y textos de ayuda que forman parte de la interfaz.
 
-El contenido del usuario no se traduce. Los títulos de artículos, notas, nombres de archivo y elementos del portapapeles conservan el idioma en que se crearon.
+El contenido del usuario no se traduce. Los nombres de regla que creas, las rutas de archivo, los destinos y las entradas del registro conservan el idioma y el formato con que se guardaron.
 
 ---
 

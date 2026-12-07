@@ -12,7 +12,7 @@ Preguntas generales sobre las funciones, la configuración y la resolución de p
 CyberWall es un cortafuegos por aplicación para Windows basado en Windows Filtering Platform (WFP) y en el Cortafuegos de Windows. Utiliza una arquitectura de denegación por defecto que intercepta las conexiones de red desconocidas y te pregunta si quieres bloquearlas, permitirlas una vez o permitirlas siempre.
 
 ### ¿CyberWall es gratuito?
-Sí. CyberWall es completamente gratuito y de código abierto bajo la licencia GPLv3. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberWall#%EF%B8%8F-donate).
+Sí. CyberWall es completamente gratuito y de código abierto bajo la licencia `GPL-3.0-only`. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberWall#%EF%B8%8F-donate).
 
 ### ¿Por qué necesita CyberWall privilegios de Administrador?
 Tanto aplicar las reglas del cortafuegos como leer los eventos de bloqueo del kernel requieren privilegios elevados.

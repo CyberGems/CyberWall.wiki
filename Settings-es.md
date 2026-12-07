@@ -30,7 +30,7 @@ Los modos del cortafuegos (**Preguntar**, **Bloquear todo**, **Killswitch**) se 
 | **Corte y restablecimiento de internet** | Aviso cuando se corta o vuelve la conexión; activado por defecto |
 | **Cambios de estado de protección** | Aviso al activar o desactivar la protección; activado por defecto |
 | **Bloqueo automático por tiempo** | Aviso cuando se bloquea automáticamente una conexión sin responder; activado por defecto y solo relevante con el bloqueo automático activo |
-| **Adaptador de red** | Detección automática del adaptador principal o un adaptador fijado para los gráficos de velocidad y la telemetría |
+| **Adaptador de red** | Detección automática del adaptador principal o un adaptador fijado para los gráficos de tráfico en vivo |
 
 Las solicitudes interactivas de permiso siempre se muestran y nunca se pausan. Los interruptores de categoría solo controlan los avisos flotantes regulares, que también aparecen en el panel de Notificaciones.
 

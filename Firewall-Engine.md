@@ -83,7 +83,7 @@ The restore is applied in a fixed order and then verified:
 
 | Step | What happens |
 |---|---|
-| 1 | `netsh advfirewall reset` runs first, because it is the only step that resets every profile at once |
+| 1 | `netsh advfirewall set allprofiles firewallpolicy blockinbound,allowoutbound` runs first, because it restores outbound access on every profile at once |
 | 2 | The inbound action captured when the protection was enabled is applied on top of the reset |
 | 3 | The effective policy is read back through the firewall API, never by parsing the localized `netsh` output |
 | 4 | If a profile still blocks outbound traffic, the reset and the captured actions are applied once more |

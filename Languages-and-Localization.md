@@ -4,7 +4,7 @@
 
 CyberWall can display its interface in several languages. This page explains the language target, how to switch, and what the translations cover.
 
-The suite target is English, Spanish, German, French, Italian and Portuguese (Brazil). English is the reference locale and the fallback. Every app with a language catalog ships all six.
+The suite target is English, Spanish, German, French, Italian and Portuguese (Brazil). English is the reference locale and the fallback. Every app with a language catalog ships all six. German, French, Italian and Brazilian Portuguese have no native reviewer on record yet, so their wording is unverified by a speaker.
 
 ---
 
@@ -12,7 +12,7 @@ The suite target is English, Spanish, German, French, Italian and Portuguese (Br
 
 1. Open **Settings** in CyberWall.
 2. Select **Interface language** and choose the language you want.
-3. Apply the change. If the app asks for a restart, accept it.
+3. Apply the change. Open windows, dialogs and toasts refresh without restarting.
 
 The chosen language is stored in the app settings and stays active after the app closes.
 
@@ -24,7 +24,7 @@ The chosen language is stored in the app settings and stays active after the app
 - Tray menu entries and installer text when the installer offers a language selector.
 - Shortcut labels and help text that are part of the interface.
 
-User content is not translated. Article titles, notes, file names and clipboard items keep the language they were created in.
+User content is not translated. Rule names you create, file paths, endpoints and log entries keep the language and format they were recorded in.
 
 ---
 
