@@ -24,7 +24,7 @@ Funcionan desde cualquier aplicación, incluso con CyberWall oculto en la bandej
 
 | Atajo | Acción |
 | --- | --- |
-| **F1** | Mostrar u ocultar la pestaña Acerca de. |
+| **F1** | Abrir o cerrar el diálogo Acerca de. |
 | **Ctrl+1** / **NumPad1** | Pestaña Cortafuegos. |
 | **Ctrl+2** / **NumPad2** / **Ctrl+H** | Pestaña Monitor de tráfico. |
 | **Ctrl+3** / **NumPad3** / **Ctrl+L** | Pestaña Registro de conexiones. |
@@ -49,7 +49,7 @@ Funcionan desde cualquier aplicación, incluso con CyberWall oculto en la bandej
 | **F5** | Actualizar las reglas. |
 | **Ctrl+C** | Copiar la ruta de la regla seleccionada. |
 | **Ctrl+Mayús+C** | Copiar el nombre del ejecutable seleccionado. |
-| **Esc** | Salir de la pestaña Acerca de, cerrar una búsqueda del encabezado o limpiar la búsqueda del registro. |
+| **Esc** | Cerrar el diálogo Acerca de, cerrar una búsqueda del encabezado o limpiar la búsqueda del registro. |
 | **Inicio** / **Fin** | Primera / última fila de reglas. Desactivado mientras se edita una regla. |
 | **Arriba** / **Abajo** | Moverse entre las cuadrículas Permitir y Bloquear. |
 | **Tab** / **Mayús+Tab** | Moverse entre cuadrículas y cuadros de búsqueda. |
@@ -62,7 +62,6 @@ Funcionan desde cualquier aplicación, incluso con CyberWall oculto en la bandej
 | --- | --- |
 | **Entrar** | Confirmar o guardar en los diálogos. |
 | **Esc** | Cancelar o cerrar diálogos y ventanas emergentes. |
-| **F5** | Actualizar el diálogo de estadísticas. |
 | **Izquierda** / **Derecha** | Abrir o cerrar los menús flotantes de la bandeja. |
 
 - Los campos de texto conservan los atajos estándar de Windows (**Ctrl+Z**, **Ctrl+Y**, **Ctrl+X**, **Ctrl+C**, **Ctrl+V**, **Ctrl+A** y **Supr**).

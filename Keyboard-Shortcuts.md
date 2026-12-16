@@ -24,7 +24,7 @@ These work from any application, even while CyberWall is hidden in the tray:
 
 | Shortcut | Action |
 | --- | --- |
-| **F1** | Toggle the About tab. |
+| **F1** | Open or close the About dialog. |
 | **Ctrl+1** / **NumPad1** | Firewall tab. |
 | **Ctrl+2** / **NumPad2** / **Ctrl+H** | Traffic Monitor tab. |
 | **Ctrl+3** / **NumPad3** / **Ctrl+L** | Connections Log tab. |
@@ -49,7 +49,7 @@ These work from any application, even while CyberWall is hidden in the tray:
 | **F5** | Refresh rules. |
 | **Ctrl+C** | Copy the selected rule path. |
 | **Ctrl+Shift+C** | Copy the selected executable name. |
-| **Esc** | Leave the About tab, close a header search or clear the log search. |
+| **Esc** | Close the About dialog, close a header search or clear the log search. |
 | **Home** / **End** | First / last rule row. Disabled while editing a rule. |
 | **Up** / **Down** | Move between the Allowed and Blocked grids. |
 | **Tab** / **Shift+Tab** | Move between grids and search boxes. |
@@ -62,7 +62,6 @@ These work from any application, even while CyberWall is hidden in the tray:
 | --- | --- |
 | **Enter** | Confirm or save in dialogs. |
 | **Esc** | Cancel or close dialogs and popups. |
-| **F5** | Refresh the Statistics dialog. |
 | **Left** / **Right** | Open or close tray flyouts. |
 
 - Text fields keep the standard Windows editing shortcuts (**Ctrl+Z**, **Ctrl+Y**, **Ctrl+X**, **Ctrl+C**, **Ctrl+V**, **Ctrl+A** and **Delete**).
