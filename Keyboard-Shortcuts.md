@@ -4,7 +4,7 @@
 
 CyberWall has two application-wide shortcuts, both configurable in **Settings → System**, plus the fixed combinations that work while the main window has focus. A single resolver handles the main-window keys; see [Traffic Monitor and Statistics](Traffic-Monitor-Statistics) for the views they open.
 
-**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for the global hotkeys that work from any app, apart from the ones Windows has always used for that action: inside the window, **Ctrl+Shift+C** copies the selection as text, the same habit as copying a file path.
+**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for the global hotkeys that work from any app, apart from the ones Windows has always used for that action.
 
 ## Global shortcuts
 
@@ -44,11 +44,11 @@ These work from any application, even while CyberWall is hidden in the tray:
 
 | Shortcut | Action |
 | --- | --- |
-| **Space** / **P** | Pause the Firewall or Traffic Monitor view. Ignored while typing in a text field. |
+| **Space** / **P** | Pause the Firewall or Traffic Monitor view. Ignored while typing in a text field, while a rule row has focus, or while a button or drop-down owns the key. |
 | **Ctrl+F** | Open rule search; inside Settings, focus and select the settings search field. |
 | **F5** | Refresh rules. |
 | **Ctrl+C** | Copy the selected rule path. |
-| **Ctrl+Shift+C** | Copy the selected executable name. |
+| **Alt+C** | Copy the selected executable name. |
 | **Esc** | Close the About dialog, close a header search, clear the log search, clear a non-empty settings search, or leave Settings when the settings search is empty. |
 | **Home** / **End** | First / last rule row. Disabled while editing a rule. |
 | **Up** / **Down** | Move between the Allowed and Blocked grids. |
