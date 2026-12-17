@@ -45,16 +45,26 @@ Funcionan desde cualquier aplicación, incluso con CyberWall oculto en la bandej
 | Atajo | Acción |
 | --- | --- |
 | **Espacio** / **P** | Pausar la vista Cortafuegos o Monitor de tráfico. Se ignora al escribir en un campo de texto. |
-| **Ctrl+F** | Abrir la búsqueda. |
+| **Ctrl+F** | Abrir la búsqueda de reglas; dentro de Configuración, enfocar y seleccionar el campo de búsqueda de ajustes. |
 | **F5** | Actualizar las reglas. |
 | **Ctrl+C** | Copiar la ruta de la regla seleccionada. |
 | **Ctrl+Mayús+C** | Copiar el nombre del ejecutable seleccionado. |
-| **Esc** | Cerrar el diálogo Acerca de, cerrar una búsqueda del encabezado o limpiar la búsqueda del registro. |
+| **Esc** | Cerrar el diálogo Acerca de, cerrar una búsqueda del encabezado, limpiar la búsqueda del registro, limpiar una búsqueda de ajustes no vacía o salir de Configuración cuando la búsqueda de ajustes está vacía. |
 | **Inicio** / **Fin** | Primera / última fila de reglas. Desactivado mientras se edita una regla. |
 | **Arriba** / **Abajo** | Moverse entre las cuadrículas Permitir y Bloquear. |
 | **Tab** / **Mayús+Tab** | Moverse entre cuadrículas y cuadros de búsqueda. |
 
 - En la cuadrícula de reglas, **Espacio** alterna la regla enfocada y avanza a la fila siguiente.
+
+## Configuración
+
+| Atajo | Acción |
+| --- | --- |
+| **Ctrl+F** | Enfocar y seleccionar el campo de búsqueda de ajustes salvo que un campo de grabación de atajos tenga el foco. |
+| **Esc** | Limpiar primero una consulta no vacía o salir de Configuración cuando la consulta está vacía. |
+| **Entrar** / **Espacio** | Activar el control enfocado. |
+
+- Mientras un campo de grabación de atajos tiene el foco, captura la siguiente combinación y es dueño del teclado, incluidos **Ctrl+F** y **Esc**.
 
 ## Diálogos y menús flotantes
 

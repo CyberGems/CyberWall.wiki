@@ -8,6 +8,21 @@ Firewall modes (**Ask**, **Block all**, **Killswitch**) are switched from the ma
 
 ---
 
+## Searching settings
+
+A search field sits above the sections, pinned under the header while the settings content scrolls. It keeps focus when Settings opens.
+
+Type a word or part of a word to filter the six sections in place. Matching ignores case and accents, and every word must appear in the same setting.
+
+- The search covers setting labels, descriptions, sub-section titles, section names, theme and tint names, and option labels such as languages, monitors, adapters, backup frequencies and retention counts.
+- It never searches current values, file paths, secrets or backup contents.
+- Results keep the original section order, with a localized count and a localized message when nothing matches.
+- Matching controls remain visible and editable, and conditional rows still follow their own switches. Clearing the search restores every section and the footer.
+
+Press `Ctrl+F` to focus and select the field from anywhere in Settings. `Escape` clears a non-empty query first and keeps Settings open; with an empty query it returns to the previous tab. While a shortcut recorder field has focus, it captures the next combination and the search does not take `Ctrl+F` from it.
+
+---
+
 ## General & Appearance
 
 | Setting | Description |

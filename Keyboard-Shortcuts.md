@@ -45,16 +45,26 @@ These work from any application, even while CyberWall is hidden in the tray:
 | Shortcut | Action |
 | --- | --- |
 | **Space** / **P** | Pause the Firewall or Traffic Monitor view. Ignored while typing in a text field. |
-| **Ctrl+F** | Open search. |
+| **Ctrl+F** | Open rule search; inside Settings, focus and select the settings search field. |
 | **F5** | Refresh rules. |
 | **Ctrl+C** | Copy the selected rule path. |
 | **Ctrl+Shift+C** | Copy the selected executable name. |
-| **Esc** | Close the About dialog, close a header search or clear the log search. |
+| **Esc** | Close the About dialog, close a header search, clear the log search, clear a non-empty settings search, or leave Settings when the settings search is empty. |
 | **Home** / **End** | First / last rule row. Disabled while editing a rule. |
 | **Up** / **Down** | Move between the Allowed and Blocked grids. |
 | **Tab** / **Shift+Tab** | Move between grids and search boxes. |
 
 - In the rules grid, **Space** toggles the focused rule and advances to the next row.
+
+## Settings
+
+| Shortcut | Action |
+| --- | --- |
+| **Ctrl+F** | Focus and select the settings search field unless a shortcut recorder has focus. |
+| **Esc** | Clear a non-empty search query first, or leave Settings when the query is empty. |
+| **Enter** / **Space** | Activate the focused control. |
+
+- While a shortcut recorder field has focus, it captures the next combination and owns the keyboard, including **Ctrl+F** and **Esc**.
 
 ## Dialogs and flyouts
 

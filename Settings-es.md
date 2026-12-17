@@ -8,6 +8,21 @@ Los modos del cortafuegos (**Preguntar**, **Bloquear todo**, **Killswitch**) se 
 
 ---
 
+## Buscar ajustes
+
+En la parte superior de las secciones hay un campo de búsqueda, fijado bajo la cabecera mientras se desplaza el contenido de Configuración. Conserva el foco al abrir Configuración.
+
+Escribe una palabra o parte de una palabra para filtrar las seis secciones en el sitio. La búsqueda no distingue mayúsculas ni acentos, y todas las palabras deben aparecer en el mismo ajuste.
+
+- La búsqueda cubre las etiquetas de los ajustes, las descripciones, los subtítulos, los nombres de sección, los nombres de temas y tintes, y las etiquetas de opciones como idiomas, monitores, adaptadores, frecuencias de respaldo y número de copias.
+- Nunca busca valores actuales, rutas de archivo, secretos ni el contenido de los respaldos.
+- Los resultados conservan el orden original de las secciones, con un contador localizado y un mensaje localizado cuando no hay coincidencias.
+- Los controles coincidentes siguen visibles y editables, y las filas condicionales siguen sus propios interruptores. Al limpiar la búsqueda se restauran todas las secciones y el pie de versión.
+
+Pulsa `Ctrl+F` para enfocar y seleccionar el campo desde cualquier parte de Configuración. `Escape` limpia primero una consulta no vacía y mantiene Configuración abierto; con la consulta vacía vuelve a la pestaña anterior. Mientras un campo de grabación de atajos tiene el foco, captura la siguiente combinación y la búsqueda no le quita `Ctrl+F`.
+
+---
+
 ## General y apariencia
 
 | Ajuste | Descripción |
