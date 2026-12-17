@@ -64,7 +64,7 @@ These work from any application, even while CyberWall is hidden in the tray:
 | **Esc** | Clear a non-empty search query first, or leave Settings when the query is empty. |
 | **Enter** / **Space** | Activate the focused control. |
 
-- While a shortcut recorder field has focus, it captures the next combination and owns the keyboard, including **Ctrl+F** and **Esc**.
+- While a shortcut recorder field has focus, it captures the next combination and owns the keyboard, including **Ctrl+F** and **Esc**. A combination the main window already uses (title bar, tabs, search or rules) is refused with an explanation instead of being saved as a global shortcut.
 
 ## Dialogs and flyouts
 

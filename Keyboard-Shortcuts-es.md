@@ -64,7 +64,7 @@ Funcionan desde cualquier aplicación, incluso con CyberWall oculto en la bandej
 | **Esc** | Limpiar primero una consulta no vacía o salir de Configuración cuando la consulta está vacía. |
 | **Entrar** / **Espacio** | Activar el control enfocado. |
 
-- Mientras un campo de grabación de atajos tiene el foco, captura la siguiente combinación y es dueño del teclado, incluidos **Ctrl+F** y **Esc**.
+- Mientras un campo de grabación de atajos tiene el foco, captura la siguiente combinación y es dueño del teclado, incluidos **Ctrl+F** y **Esc**. Una combinación que la ventana principal ya usa (barra de título, pestañas, búsqueda o reglas) se rechaza con una explicación en vez de guardarse como atajo global.
 
 ## Diálogos y menús flotantes
 
