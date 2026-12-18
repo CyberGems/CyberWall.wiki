@@ -10,12 +10,13 @@ Esta guía explica cómo instalar CyberWall, compilarlo desde el código fuente 
 
 | Requisito | Mínimo |
 |---|---|
-| **Sistema operativo** | Windows 10 (64 bits) o posterior |
+| **Sistema operativo** | Windows 10 de 64 bits o posterior |
 | **Arquitectura** | x64 |
-| **Privilegios** | Administrador (necesario para WFP) |
-| **Runtime** | .NET 10 (incluido en el instalador) |
+| **Procesador** | Doble núcleo a 1 GHz o equivalente |
+| **Memoria** | 2 GB |
 | **Espacio en disco** | ~100 MB |
-
+| **Entorno de ejecución** | Runtime de escritorio .NET 10 incluido |
+| **Privilegios** | Administrador (necesario para el filtrado WFP) |
 ---
 
 ## Métodos de instalación
