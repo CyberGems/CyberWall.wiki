@@ -49,6 +49,7 @@ The window shows a notice when the service is the one enforcing the protection, 
 
 ### Launch with Windows
 CyberWall can start automatically:
+- Fresh installer runs leave auto-start off unless you select **Run CyberWall when Windows starts**; updates preserve your choice, and Settings mirrors the actual Windows registration
 - **Settings** → General → **Run at Startup**
 - Or: Windows Settings → Apps → Startup
 

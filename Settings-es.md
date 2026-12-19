@@ -59,7 +59,7 @@ La tarjeta se divide en cuatro grupos.
 
 | Ajuste | Descripción |
 |---|---|
-| **Ejecutar al iniciar Windows** | Inicia CyberWall al iniciar sesión en Windows; activado por defecto |
+| **Ejecutar al iniciar Windows** | Inicia CyberWall al iniciar sesión en Windows; refleja el registro de inicio real de Windows y está desactivado por defecto en instalaciones nuevas |
 | **Iniciar minimizado** | Arranca oculto en la bandeja del sistema; activado por defecto. Solo afecta al arranque con Windows, así que abrir CyberWall a mano siempre muestra la ventana |
 | **Enviar a la bandeja al cerrar** | El botón de cierre oculta la ventana en lugar de salir; activado por defecto |
 

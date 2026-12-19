@@ -38,7 +38,7 @@ This guide covers installing CyberWall, building from source, and running as a W
 - Asks for the installer language on every run and applies it to the wizard only; CyberWall keeps its own language setting and follows the Windows display language on first run
 - Creates Start Menu shortcuts
 - Creates Desktop shortcut (optional)
-- Adds auto-start entry via Task Scheduler (optional)
+- Adds the optional auto-start scheduled task when you select **Run CyberWall when Windows starts** (unchecked by default; updates preserve your previous choice)
 - Adds Windows Firewall allow rules for CyberWall itself
 
 ### Windows SmartScreen

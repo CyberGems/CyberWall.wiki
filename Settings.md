@@ -59,7 +59,7 @@ The card is split into four groups.
 
 | Setting | Description |
 |---|---|
-| **Run at startup** | Launch CyberWall when you sign in to Windows; on by default |
+| **Run at startup** | Launch CyberWall when you sign in to Windows; mirrors the actual Windows startup registration and is off by default on fresh installs |
 | **Start minimized** | Start hidden in the system tray; on by default. It only applies to the Windows sign-in launch, so opening CyberWall by hand always shows the window |
 | **Send to tray on close** | The close button hides the window instead of exiting; on by default |
 

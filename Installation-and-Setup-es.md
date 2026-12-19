@@ -39,7 +39,7 @@ Esta guía explica cómo instalar CyberWall, compilarlo desde el código fuente 
 - Pregunta el idioma del instalador en cada ejecución y lo aplica solo al asistente; CyberWall conserva su propio ajuste de idioma y sigue el idioma de presentación de Windows en el primer arranque
 - Crea accesos directos en el menú Inicio
 - Crea un acceso directo en el escritorio (opcional)
-- Añade una entrada de inicio automático mediante el Programador de tareas (opcional)
+- Añade la tarea programada de inicio automático opcional cuando marcas **Ejecutar CyberWall al iniciar Windows** (desmarcada por defecto; las actualizaciones conservan tu elección anterior)
 - Añade reglas de permiso en el Cortafuegos de Windows para el propio CyberWall
 
 ### Windows SmartScreen

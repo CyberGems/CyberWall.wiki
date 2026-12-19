@@ -49,6 +49,7 @@ La ventana muestra un aviso cuando es el servicio quien aplica la protección, y
 
 ### Arrancar con Windows
 CyberWall puede iniciarse automáticamente:
+- Las instalaciones nuevas dejan el inicio automático desactivado salvo que marques **Ejecutar CyberWall al iniciar Windows**; las actualizaciones conservan tu elección y Configuración refleja el registro real de Windows
 - **Configuración** → General → **Ejecutar al iniciar Windows**
 - O bien: Configuración de Windows → Aplicaciones → Inicio
 
