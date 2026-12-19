@@ -4,6 +4,8 @@
 
 CyberWall tiene dos atajos de aplicación, ambos configurables en **Configuración → Sistema**, además de las combinaciones fijas que funcionan mientras la ventana principal tiene el foco. Un único controlador resuelve las teclas de la ventana principal; consulta [Tráfico y estadísticas](Traffic-Monitor-Statistics-es) para ver las vistas que abren.
 
+Pulsa **Ctrl+/** o elige **Ayuda > Atajos de teclado** en el menú Más, en el desplegable Ayuda del menú de la bandeja o en el submenú Ayuda del widget flotante para abrir la hoja de referencia integrada. Agrupa los atajos fijos, resuelve tus atajos globales actuales y filtra al escribir; **Esc** borra primero la consulta y cierra la hoja en la siguiente pulsación.
+
 **Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos globales que funcionan desde cualquier aplicación, salvo las que Windows usa desde siempre para esa acción.
 
 ## Atajos globales
@@ -36,6 +38,7 @@ Funcionan desde cualquier aplicación, incluso con CyberWall oculto en la bandej
 | **Alt+M** | Menú Más. |
 | **Win+Abajo** / **Win+Arriba** | Minimizar / restaurar la ventana (gestos de Windows). |
 | **Alt+F4** | Misma acción que la X: oculta a la bandeja si **Enviar a la bandeja al cerrar** está activo; si no, cierra la app. Usa **Salir** en el menú de la bandeja para cerrarla por completo. |
+| **Ctrl+/** | Abre la hoja de atajos de teclado. |
 
 - Los dígitos del teclado numérico y los alias con letras son controladores reales, aunque la documentación antigua solo enumeraba **Ctrl+1** a **Ctrl+5**.
 - **Alt+W** sigue alternando el widget mientras la ventana principal tiene el foco. Desde cualquier otra app, usa el atajo global **Alt+Mayús+F2**.

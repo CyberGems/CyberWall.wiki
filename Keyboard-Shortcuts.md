@@ -4,6 +4,8 @@
 
 CyberWall has two application-wide shortcuts, both configurable in **Settings → System**, plus the fixed combinations that work while the main window has focus. A single resolver handles the main-window keys; see [Traffic Monitor and Statistics](Traffic-Monitor-Statistics) for the views they open.
 
+Press **Ctrl+/** or choose **Help > Keyboard shortcuts** in the More menu, the tray menu's Help flyout or the floating widget's Help submenu to open the built-in reference sheet. It groups the fixed shortcuts, resolves your current global hotkeys and filters as you type; **Esc** clears the query first and closes the sheet on the next press.
+
 **Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for the global hotkeys that work from any app, apart from the ones Windows has always used for that action.
 
 ## Global shortcuts
@@ -36,6 +38,7 @@ These work from any application, even while CyberWall is hidden in the tray:
 | **Alt+M** | More menu. |
 | **Win+Down** / **Win+Up** | Minimize / restore the window (Windows gestures). |
 | **Alt+F4** | Same action as the X: hides to the tray when **Send to tray on close** is on, otherwise closes the app. Use **Exit** in the tray menu to close it completely. |
+| **Ctrl+/** | Open the keyboard shortcuts sheet. |
 
 - The number-pad digits and letter aliases are real handlers, even though older documentation listed only **Ctrl+1** to **Ctrl+5**.
 - **Alt+W** still toggles the widget while the main window has focus. From any other app, use the global **Alt+Shift+F2** shortcut.
