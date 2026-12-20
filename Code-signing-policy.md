@@ -2,11 +2,11 @@
 
 # Code signing policy
 
-Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
+CyberWall is not signed yet. No app in the CyberGems suite currently qualifies for free open-source signing and no code-signing certificate has been obtained. If the project receives donations, they would go toward acquiring one.
 
 ## What is signed
 
-The following files are code signed through SignPath Foundation:
+No files are code signed today. The table below lists the files that would be signed if signing is ever introduced:
 
 | File | Description |
 |---|---|
@@ -14,14 +14,14 @@ The following files are code signed through SignPath Foundation:
 | `CyberWall.Service.exe` | Background service |
 | `CyberWall-Setup-vX.Y.Z.exe` | Inno Setup installer |
 
-The portable archive contains the same signed application and service binaries.
+The portable archive would contain the same signed application and service binaries.
 
 ## Team roles
 
 - **Committers and reviewers:** [CyberGems](https://github.com/CyberGems), owner and sole maintainer of the repository.
 - **Approvers:** [CyberGems](https://github.com/CyberGems).
 
-Releases are built by GitHub Actions from a tag in [CyberGems/CyberWall](https://github.com/CyberGems/CyberWall). The approver creates the tag and approves each signing request manually. No binary is signed from a developer machine or from untagged code.
+Releases are built by GitHub Actions from a tag in [CyberGems/CyberWall](https://github.com/CyberGems/CyberWall). The approver creates the tag. No signing request exists today because signing is not active. If it is introduced, no binary would be signed from a developer machine or from untagged code.
 
 ## Signing order
 
@@ -35,7 +35,7 @@ The installer embeds the published files, so the order matters:
 
 ## Artifact metadata
 
-Signed binaries declare the product name `CyberWall` and the product version from `Directory.Build.props`. SignPath enforces these attributes through metadata restrictions, and the release pipeline will fail when they do not match.
+If signing is introduced, signed binaries would declare the product name `CyberWall` and the product version from `Directory.Build.props`. SignPath would enforce these attributes through metadata restrictions, and the release pipeline would fail when they do not match.
 
 ## Privacy policy
 
@@ -61,9 +61,9 @@ The full per-app statement, including the list of automatic connections and how 
 Get-AuthenticodeSignature .\CyberWall-Setup-vX.Y.Z.exe | Format-List Status, SignerCertificate
 ```
 
-A signed build reports `Status: Valid`, a signer certificate issued to SignPath Foundation, and a timestamp counter-signature. Every release also publishes the SHA256 of each file so downloads can be verified independently.
+A signed build would report `Status: Valid`, a signer certificate issued to SignPath Foundation, and a timestamp counter-signature. Every release publishes the SHA256 of each file so downloads can be verified independently today.
 
 ## Current status
 
-CyberWall has applied to SignPath Foundation. Releases published before the project is approved are unsigned and rely on the SHA256 published in the release notes; the antivirus and SmartScreen warnings caused by that are documented in [Installation & Setup](Installation-and-Setup).
+CyberWall does not currently meet the requirements for free open-source signing. Every release published so far is unsigned and relies on the SHA256 published in the release notes; the antivirus and SmartScreen warnings caused by that are documented in [Installation & Setup](Installation-and-Setup).
 

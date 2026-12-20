@@ -2,11 +2,11 @@
 
 # Política de firma de código
 
-Firma de código gratuita proporcionada por [SignPath.io](https://about.signpath.io), con certificado de [SignPath Foundation](https://signpath.org).
+CyberWall aún no está firmado. Ninguna app de CyberGems cumple hoy los requisitos de la firma gratuita para código abierto y todavía no se ha obtenido ningún certificado de firma de código. Si el proyecto recibe donaciones, se destinarían a adquirir uno.
 
 ## Qué se firma
 
-Los siguientes archivos se firman mediante SignPath Foundation:
+Ningún archivo está firmado hoy. La tabla siguiente lista los archivos que se firmarían si se introduce la firma en el futuro:
 
 | Archivo | Descripción |
 |---|---|
@@ -14,14 +14,14 @@ Los siguientes archivos se firman mediante SignPath Foundation:
 | `CyberWall.Service.exe` | Servicio en segundo plano |
 | `CyberWall-Setup-vX.Y.Z.exe` | Instalador de Inno Setup |
 
-El archivo portable contiene los mismos binarios firmados de la aplicación y del servicio.
+El archivo portable contendría los mismos binarios firmados de la aplicación y del servicio.
 
 ## Funciones del equipo
 
 - **Autores y revisores:** [CyberGems](https://github.com/CyberGems), propietario y único mantenedor del repositorio.
 - **Aprobadores:** [CyberGems](https://github.com/CyberGems).
 
-Las versiones se compilan con GitHub Actions a partir de una etiqueta en [CyberGems/CyberWall](https://github.com/CyberGems/CyberWall). El aprobador crea la etiqueta y aprueba cada solicitud de firma manualmente. Ningún binario se firma desde el equipo de un desarrollador ni a partir de código sin etiquetar.
+Las versiones se compilan con GitHub Actions a partir de una etiqueta en [CyberGems/CyberWall](https://github.com/CyberGems/CyberWall). El aprobador crea la etiqueta. Hoy no existe ninguna solicitud de firma porque la firma no está activa. Si se introduce, ningún binario se firmaría desde el equipo de un desarrollador ni a partir de código sin etiquetar.
 
 ## Orden de firma
 
@@ -35,7 +35,7 @@ El instalador incorpora los archivos publicados, así que el orden importa:
 
 ## Metadatos de los artefactos
 
-Los binarios firmados declaran el nombre de producto `CyberWall` y la versión de producto de `Directory.Build.props`. SignPath exige estos atributos mediante restricciones de metadatos, y la canalización de publicación falla si no coinciden.
+Si se introduce la firma, los binarios firmados declararían el nombre de producto `CyberWall` y la versión de producto de `Directory.Build.props`. SignPath exigiría estos atributos mediante restricciones de metadatos, y la canalización de publicación fallaría si no coinciden.
 
 ## Política de privacidad
 
@@ -61,9 +61,9 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 Get-AuthenticodeSignature .\CyberWall-Setup-vX.Y.Z.exe | Format-List Status, SignerCertificate
 ```
 
-Una compilación firmada indica `Status: Valid`, un certificado de firmante emitido a nombre de SignPath Foundation y una contra firma con marca de tiempo. Cada versión publica también el SHA256 de cada archivo para que las descargas puedan verificarse de forma independiente.
+Una compilación firmada indicaría `Status: Valid`, un certificado de firmante emitido a nombre de SignPath Foundation y una contra firma con marca de tiempo. Cada versión publica el SHA256 de cada archivo para que las descargas puedan verificarse de forma independiente hoy.
 
 ## Estado actual
 
-CyberWall ha solicitado su admisión en SignPath Foundation. Las versiones publicadas antes de la aprobación del proyecto no están firmadas y se basan en el SHA256 publicado en las notas de la versión; las advertencias de antivirus y de SmartScreen que esto provoca se documentan en [Instalación y configuración](Installation-and-Setup-es).
+CyberWall no cumple todavía los requisitos de la firma gratuita para código abierto. Todas las versiones publicadas hasta ahora están sin firmar y se basan en el SHA256 publicado en las notas de la versión; las advertencias de antivirus y de SmartScreen que esto provoca se documentan en [Instalación y configuración](Installation-and-Setup-es).
 
