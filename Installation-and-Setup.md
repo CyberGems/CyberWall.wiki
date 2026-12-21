@@ -70,6 +70,14 @@ The portable archive from the same release is not affected and can be used inste
 
 ---
 
+## First run
+
+On the first launch, CyberWall opens a three-step welcome guide. The first step chooses the interface language, theme and accent tint. The second chooses the initial firewall mode and the tray or prompt-sound preferences. The final step summarizes the active mode and the global shortcut.
+
+Every choice can be changed later in Settings. To reopen the guide, use **Settings → General & Appearance → Show welcome guide**.
+
+---
+
 ## Building from Source
 
 ### Prerequisites

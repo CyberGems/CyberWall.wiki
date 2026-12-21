@@ -28,7 +28,9 @@ Press `Ctrl+F` to focus and select the field from anywhere in Settings. `Escape`
 | Setting | Description |
 |---|---|
 | **Interface Language** | English, Español, Deutsch, Français, Italiano or Português (Brasil), applied to windows, notifications, menus and metrics without restarting; first run follows the Windows display language |
-| **Application Theme** | **CyberWall** (default), **Gray** or **Light** theme cards; applied instantly without restarting |
+| **Application Theme** | **CyberWall** (default), **Gray** or **Light** theme cards with live previews; applied instantly without restarting |
+| **Accent tint** | Cyan (default), Coral, Blue, Violet, Green, Amber, Rose or Silver; recolors highlights and accents across all three themes, with Silver giving monochrome gray |
+| **Welcome guide** | **Show welcome guide** replays the three-step first-run setup for language, appearance, firewall mode, tray behavior and prompt sound |
 
 ---
 
