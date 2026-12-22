@@ -26,7 +26,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberWall.
 | **Supervisión de conexiones** | Registro de eventos en tiempo real y velocidad de red |
 | **Reglas inteligentes** | Resolución automática de ejecutables auxiliares |
 | **Notificaciones** | Avisos emergentes estilo GlassWire |
-| **Temas y tintes de acento** | Tres tarjetas de tema y ocho tintes de acento, con Plata para gris monocromo |
+| **Temas y tintes de acento** | Tres tarjetas de tema con vistas previas en miniatura y diez tintes de acento, con Plata para gris monocromo |
 | **Búsqueda en Configuración** | Búsqueda fijada en todas las secciones de Configuración, sin distinguir mayúsculas ni acentos |
 | **Guía de bienvenida** | Configuración inicial de tres pasos para idioma, aspecto, modo del cortafuegos y avisos de bandeja |
 | **Seis idiomas** | Interfaz en inglés, español, alemán, francés, italiano y portugués (Brasil) |
