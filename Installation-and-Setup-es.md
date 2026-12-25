@@ -73,9 +73,9 @@ El archivo portable de la misma versión no se ve afectado y puede usarse en su 
 
 ## Primer arranque
 
-En el primer inicio, CyberWall abre una guía de bienvenida de tres pasos. El primer paso elige el idioma de la interfaz, el tema y el tinte de acento. El segundo elige el modo inicial del cortafuegos y las preferencias de bandeja o sonido de avisos. El paso final resume el modo activo y el atajo global.
+En el primer inicio, CyberWall abre la configuración rápida de tres pasos. El primer paso elige el idioma de la interfaz, el tema y el tinte de acento. El segundo elige el modo inicial del cortafuegos y las preferencias de bandeja o sonido de avisos. El paso final resume el modo activo y el atajo global.
 
-Todas las opciones se pueden cambiar más adelante en Configuración. Para volver a abrir la guía, usa **Configuración → General y apariencia → Mostrar guía de bienvenida**.
+Todas las opciones se pueden cambiar más adelante en Configuración. Para volver a abrirla, usa **Configuración → General y apariencia → Mostrar configuración rápida**.
 
 ---
 

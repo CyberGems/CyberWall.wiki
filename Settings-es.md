@@ -30,7 +30,7 @@ Pulsa `Ctrl+F` para enfocar y seleccionar el campo desde cualquier parte de Conf
 | **Idioma de la interfaz** | English, Español, Deutsch, Français, Italiano o Português (Brasil), aplicado a ventanas, notificaciones, menús y métricas sin reiniciar; el primer arranque sigue el idioma de presentación de Windows |
 | **Tema de la interfaz** | Tarjetas de tema **CyberWall** (predeterminado), **Gris** o **Claro** con vistas previas en miniatura pintadas con el tinte activo; se aplica al instante sin reiniciar |
 | **Color de acento del tema** | Cian (predeterminado), Azul, Violeta, Fucsia, Rosa, Rojo, Coral, Ámbar, Verde o Plata; recolorea resaltados y acentos en los tres temas, y Plata produce gris monocromo; cada muestra indica su nombre en una ayuda emergente |
-| **Guía de bienvenida** | **Mostrar guía de bienvenida** repite la configuración inicial de tres pasos para idioma, aspecto, modo del cortafuegos, comportamiento de la bandeja y sonido de avisos |
+| **Configuración rápida** | **Mostrar configuración rápida** repite la configuración inicial de tres pasos para idioma, aspecto, modo del cortafuegos, comportamiento de la bandeja y sonido de avisos |
 
 ---
 

@@ -28,7 +28,7 @@ Here you can learn about the functions and detailed usage of CyberWall.
 | **Notifications** | GlassWire-style toast alerts |
 | **Themes & Accent Tints** | Three theme cards with live mini-window previews and ten accent tints, with Silver for monochrome gray |
 | **Settings Search** | Pinned search across every Settings section, ignoring case and accents |
-| **Welcome Guide** | Three-step first-run setup for language, look, firewall mode and tray alerts |
+| **Quick setup** | Three-step first-run flow for language, look, firewall mode and tray alerts |
 | **Six Languages** | English, Spanish, German, French, Italian and Portuguese (Brazil) UI |
 
 ---
